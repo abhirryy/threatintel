@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T16:19:40Z",
+  "generated_at": "2026-11-29T22:44:58Z",
   "next_update_hint": "every 3 hours",
   "counts": {
     "osint_news": 150,
@@ -7,6 +7,14 @@
     "attack_surface": 60
   },
   "osint_news": [
+    {
+      "title": "Backdoored PHP Obfuscator, (Sun, Nov 29th)",
+      "summary": "There are many reasons why someone would obfuscate backdoors. Few of them are \"good\". Many websites offer easy-to-use web-based tools to obfuscate PHP code. One of our readers, Patrick Scholing from DNSBunker.org , spotted an interesting one that does a bit more than simply obfuscate code: obfuscator[.]tools.",
+      "url": "https://isc.sans.edu/diary/rss/33556",
+      "source": "SANS Internet Storm Center",
+      "published": "2026-11-29T21:02:10Z",
+      "actors": []
+    },
     {
       "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
       "summary": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
@@ -477,14 +485,6 @@
       "url": "https://www.darkreading.com/cyber-risk/satellites-ground-level-cybersecurity-problem",
       "source": "Dark Reading",
       "published": "2026-11-24T22:05:34Z",
-      "actors": []
-    },
-    {
-      "title": "Webworm APT Slithers Into Networks With Customized SoftEther VPN",
-      "summary": "The China-aligned espionage group rebuilt the open source VPN software from source, stripping out the artifacts that would normally expose it to defenders.",
-      "url": "https://www.darkreading.com/perimeter/webworm-slithers-customized-softether-vpn",
-      "source": "Dark Reading",
-      "published": "2026-11-24T21:48:06Z",
       "actors": []
     }
   ],
