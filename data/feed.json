@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T18:43:38Z",
+  "generated_at": "2026-11-29T00:04:06Z",
   "next_update_hint": "every 3 hours",
   "counts": {
     "osint_news": 150,
@@ -336,6 +336,14 @@
       "actors": []
     },
     {
+      "title": "AI Is Exposing Problems Security Has Lived With for Years",
+      "summary": "At Cyber Week 2026, conversations centered on how AI is cutting the time security teams have to respond to threats and exposing gaps in how organizations detect and fix risks.",
+      "url": "https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years",
+      "source": "Dark Reading",
+      "published": "2026-11-25T14:06:06Z",
+      "actors": []
+    },
+    {
       "title": "Latin America Sees Cyberattacks on Ports, Pipelines & Manufacturing",
       "summary": "From the Port of Santos in Brazil to a pipeline in Argentina, cyberattacks are increasingly affecting industrial systems throughout the region.",
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/latin-america-cyberattacks-ports-pipelines-manufacturing",
@@ -432,6 +440,14 @@
       "actors": []
     },
     {
+      "title": "What Chasing the Holy Grail of Hacking Was Like",
+      "summary": "Xint.io's Brian Pak shares how an AI system his team built surfaced a critical, unauthenticated remote-code-execution path in nginx in just 90 minutes — and why finding it raised bigger questions about the future of vulnerability research.",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking",
+      "source": "Dark Reading",
+      "published": "2026-11-24T23:30:19Z",
+      "actors": []
+    },
+    {
       "title": "Satellites Have a Ground-Level Cybersecurity Problem",
       "summary": "Weaknesses in the ground-based infrastructure supporting satellite services are becoming more consequential as a new space race gathers pace.",
       "url": "https://www.darkreading.com/cyber-risk/satellites-ground-level-cybersecurity-problem",
@@ -469,22 +485,6 @@
       "url": "https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html",
       "source": "The Hacker News",
       "published": "2026-11-24T13:28:26Z",
-      "actors": []
-    },
-    {
-      "title": "Okta Links ShinyHunters-Associated Vishing Group to New INCEPTION Data Leak Site",
-      "summary": "A threat cluster previously assessed to be affiliated with the ShinyHunters extortion crew may have rebranded and continued operations under a new name called INCEPTION, according to Okta's Threat Intelligence team. The cluster, dubbed O-UNC-053, is characterized by the use of voice phishing (aka vishing) attacks to…",
-      "url": "https://thehackernews.com/2026/11/okta-links-shinyhunters-associated.html",
-      "source": "The Hacker News",
-      "published": "2026-11-24T13:28:21Z",
-      "actors": []
-    },
-    {
-      "title": "Hackers Found a Way Around GitHub SHA Pinning. This Webinar Explains How to Close the Gap",
-      "summary": "Pinning GitHub Actions to an exact version of their code, known as SHA pinning, has become the go-to defense against software supply chain attacks. Attackers have already found a way around it. In March 2026, the hackers who hijacked Trivy, a widely used open-source security scanner, planted malicious code that looked…",
-      "url": "https://thehackernews.com/2026/11/hackers-found-way-around-github-sha.html",
-      "source": "The Hacker News",
-      "published": "2026-11-24T12:42:09Z",
       "actors": []
     }
   ],
