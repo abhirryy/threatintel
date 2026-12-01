@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T14:36:14Z",
+  "generated_at": "2026-12-01T05:02:41Z",
   "next_update_hint": "every 3 hours",
   "counts": {
     "osint_news": 150,
@@ -8,19 +8,179 @@
   },
   "osint_news": [
     {
-      "title": "Japan’s JERA power company says it was hacked",
-      "summary": "Japan’s largest power generation company, JERA, said an unauthorized party accessed its systems.",
-      "url": "https://therecord.media/japan-jera-cyberattack-energy",
-      "source": "The Record",
-      "published": "2026-11-30T13:30:00Z",
+      "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+      "summary": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, the company said yesterday. The two schemes are the standards meant to keep data safe from future quantum computers. An…",
+      "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+      "source": "The Hacker News",
+      "published": "2026-12-01T02:29:47Z",
       "actors": []
     },
     {
-      "title": "Czechia suspends government portals, digital ID service after cyberattack",
-      "summary": "Czech authorities took three major digital government services offline over the weekend following an attempted cyberattack, amid reports of similar incidents targeting public institutions across Europe.",
-      "url": "https://therecord.media/czechia-cyberattack-europe-hackers",
+      "title": "ISC Stormcast For Tuesday, December 1st, 2026 https://isc.sans.edu/podcastdetail/10198, (Tue, Dec 1st)",
+      "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+      "url": "https://isc.sans.edu/diary/rss/33560",
+      "source": "SANS Internet Storm Center",
+      "published": "2026-12-01T02:00:02Z",
+      "actors": []
+    },
+    {
+      "title": "New Google Authenticator update locks iOS 27 users out of accounts",
+      "summary": "A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from accessing their two-factor authentication (2FA) codes and locking some out of their online accounts. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
+      "source": "BleepingComputer",
+      "published": "2026-11-30T23:16:29Z",
+      "actors": []
+    },
+    {
+      "title": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
+      "summary": "Godfather Tech's Android malware joins a growing number of mobile crimeware tools using AI to assess a victim's financial standing.",
+      "url": "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs",
+      "source": "Dark Reading",
+      "published": "2026-11-30T22:09:52Z",
+      "actors": []
+    },
+    {
+      "title": "Google to stop blocking search history for users who opt not to share it for AI training",
+      "summary": "Since the summer, Google users who didn't want their search results to train AI have lost those results. After protests, the company says it has a new, user-friendly policy.",
+      "url": "https://therecord.media/google-allows-search-history-users-opt-out-ai-training",
       "source": "The Record",
-      "published": "2026-11-30T13:15:00Z",
+      "published": "2026-11-30T21:30:00Z",
+      "actors": []
+    },
+    {
+      "title": "Turnitin confirms student data exposed in education platform breach",
+      "summary": "Education technology company Turnitin has issued an update on last week's cyberattack, confirming that threat actors gained unauthorized access to certain systems between October 1 and November 23. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+      "source": "BleepingComputer",
+      "published": "2026-11-30T21:26:26Z",
+      "actors": []
+    },
+    {
+      "title": "Ghana warns of cyberattacks on financial system amid banking disruptions",
+      "summary": "Ghana’s financial system is facing multiple cybersecurity incidents that have impacted dozens of banks, the country’s central bank warned.",
+      "url": "https://therecord.media/ghana-cyberattack-financial-system",
+      "source": "The Record",
+      "published": "2026-11-30T21:15:00Z",
+      "actors": []
+    },
+    {
+      "title": "The CISO's Evolving Role: From Risk to Resilience",
+      "summary": "In this video, Renee Guttmann, longtime former CISO, reflects on more than three decades in cybersecurity, sharing lessons on building security programs at major global companies and how being a cyber leader has changed.",
+      "url": "https://www.darkreading.com/cybersecurity-operations/ciso-evolving-role-risk-resilience",
+      "source": "Dark Reading",
+      "published": "2026-11-30T20:48:18Z",
+      "actors": []
+    },
+    {
+      "title": "German drugstore dm discloses Bazaarvoice customer data breach",
+      "summary": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+      "source": "BleepingComputer",
+      "published": "2026-11-30T20:18:59Z",
+      "actors": []
+    },
+    {
+      "title": "'React2Keys' Campaign Plunders Org Credentials via React2Shell",
+      "summary": "An attacker automated the exploitation of the critical 'React2Shell' Next.js flaw, harvesting tens of thousands of credentials from cloud, AI, and CI/CD systems across 400-plus organizations.",
+      "url": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell",
+      "source": "Dark Reading",
+      "published": "2026-11-30T19:36:32Z",
+      "actors": []
+    },
+    {
+      "title": "The Importance of Open Source for Securing AI Workloads: KubeCon 2026 Highlights",
+      "summary": "Key takeaways for security teams from the cloud-native community with new open source tools for secure agentic AI adoption.",
+      "url": "https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026",
+      "source": "Dark Reading",
+      "published": "2026-11-30T19:15:23Z",
+      "actors": []
+    },
+    {
+      "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+      "summary": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior. The demonstration, detailed by CertiK, aims to subvert the assumption that two systems loading…",
+      "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+      "source": "The Hacker News",
+      "published": "2026-11-30T17:53:41Z",
+      "actors": []
+    },
+    {
+      "title": "College Board says ‘sophisticated AI tools’ used to breach user accounts",
+      "summary": "The nonprofit behind the SAT and AP exams suffered a cyberattack involving hackers using “sophisticated AI tools.”",
+      "url": "https://therecord.media/cyberattack-college-board-ai",
+      "source": "The Record",
+      "published": "2026-11-30T16:45:00Z",
+      "actors": []
+    },
+    {
+      "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+      "summary": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today. A typical infected box quietly runs 6 to 8 bandwidth-sharing programs from legitimate platforms such as…",
+      "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+      "source": "The Hacker News",
+      "published": "2026-11-30T16:38:52Z",
+      "actors": []
+    },
+    {
+      "title": "Backdoored PHP Obfuscator, (Sun, Nov 29th)",
+      "summary": "There are many reasons why someone would obfuscate backdoors. Few of them are \"good\". Many websites offer easy-to-use web-based tools to obfuscate PHP code. One of our readers, Patrick Scholing from DNSBunker.org , spotted an interesting one that does a bit more than simply obfuscate code: obfuscator[.]tools.",
+      "url": "https://isc.sans.edu/diary/rss/33556",
+      "source": "SANS Internet Storm Center",
+      "published": "2026-11-30T16:34:34Z",
+      "actors": []
+    },
+    {
+      "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+      "summary": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+      "source": "BleepingComputer",
+      "published": "2026-11-30T16:20:14Z",
+      "actors": []
+    },
+    {
+      "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+      "summary": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service. The company said it found an unauthorized login to its own AWS account last Wednesday morning, the same morning customers…",
+      "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+      "source": "The Hacker News",
+      "published": "2026-11-30T16:02:56Z",
+      "actors": []
+    },
+    {
+      "title": "Kazakh education platform has 2nd cyberattack, this time aimed at students",
+      "summary": "The widely used Kazakh education software BilimClass suffered a breach over the weekend that briefly prompted a shutdown.",
+      "url": "https://therecord.media/kazakhstan-bilimclass-second-breach",
+      "source": "The Record",
+      "published": "2026-11-30T15:55:00Z",
+      "actors": []
+    },
+    {
+      "title": "'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos",
+      "summary": "Attackers are threatening the software supply chain via poisoned coding-agent skills and plug-ins, and MopsStealer infections are still spreading.",
+      "url": "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos",
+      "source": "Dark Reading",
+      "published": "2026-11-30T15:48:50Z",
+      "actors": []
+    },
+    {
+      "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+      "summary": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can become a way into production systems. Some of this week's security holes have been around for years.…",
+      "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+      "source": "The Hacker News",
+      "published": "2026-11-30T15:16:38Z",
+      "actors": []
+    },
+    {
+      "title": "AI agents can cut security corners—and you wouldn’t even notice",
+      "summary": "AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why organizations need greater visibility into how AI agents perform their tasks. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
+      "source": "BleepingComputer",
+      "published": "2026-11-30T15:01:11Z",
+      "actors": []
+    },
+    {
+      "title": "Moscow court orders psychiatric treatment for programmer behind Russian Post hack",
+      "summary": "A Moscow court has ordered a computer programmer to undergo mandatory psychiatric treatment for his role in a 2021 cyberattack on Russia’s state-owned postal service.",
+      "url": "https://therecord.media/russia-post-cyberattack-sentencing",
+      "source": "The Record",
+      "published": "2026-11-30T15:00:00Z",
       "actors": []
     },
     {
@@ -53,6 +213,22 @@
       "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
       "source": "The Hacker News",
       "published": "2026-11-30T12:04:14Z",
+      "actors": []
+    },
+    {
+      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+      "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-61500 Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability CVE-2026-125160 TYPO3 CMS Information Disclosure…",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+      "source": "CISA Advisories",
+      "published": "2026-11-30T12:00:00Z",
+      "actors": []
+    },
+    {
+      "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
+      "summary": "Purpose CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrusions relative to traditional offensive cyber campaigns. AOFs are large language model (LLM)-driven offensive frameworks that…",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+      "source": "CISA Advisories",
+      "published": "2026-11-30T12:00:00Z",
       "actors": []
     },
     {
@@ -109,14 +285,6 @@
       "url": "https://isc.sans.edu/diary/rss/33558",
       "source": "SANS Internet Storm Center",
       "published": "2026-11-30T02:00:03Z",
-      "actors": []
-    },
-    {
-      "title": "Backdoored PHP Obfuscator, (Sun, Nov 29th)",
-      "summary": "There are many reasons why someone would obfuscate backdoors. Few of them are \"good\". Many websites offer easy-to-use web-based tools to obfuscate PHP code. One of our readers, Patrick Scholing from DNSBunker.org , spotted an interesting one that does a bit more than simply obfuscate code: obfuscator[.]tools.",
-      "url": "https://isc.sans.edu/diary/rss/33556",
-      "source": "SANS Internet Storm Center",
-      "published": "2026-11-29T21:02:10Z",
       "actors": []
     },
     {
@@ -192,22 +360,6 @@
       "actors": []
     },
     {
-      "title": "New Boston Scientific data breach exposes personal, medical info",
-      "summary": "Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
-      "source": "BleepingComputer",
-      "published": "2026-11-27T18:57:42Z",
-      "actors": []
-    },
-    {
-      "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
-      "summary": "A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that lets unauthenticated attackers execute commands on vulnerable servers. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
-      "source": "BleepingComputer",
-      "published": "2026-11-27T17:06:13Z",
-      "actors": []
-    },
-    {
       "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
       "summary": "A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to gather intelligence on South China Sea defense and military agreements. The previously undocumented incursion set, detailed by SOCRadar, has been codenamed…",
       "url": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
@@ -216,59 +368,11 @@
       "actors": []
     },
     {
-      "title": "Matters.AI Lands India’s Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks",
+      "title": "Matters.AI Lands India's Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks",
       "summary": "The security startup consolidates four legacy security tools into an autonomous platform that uses context-aware AI to trace sensitive data lineage, analyze user intent, and automatically remediate threats across enterprise environments.",
       "url": "https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks",
       "source": "Dark Reading",
       "published": "2026-11-27T15:27:20Z",
-      "actors": []
-    },
-    {
-      "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
-      "summary": "Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies, including the FBI, CIA, and Treasury Department. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
-      "source": "BleepingComputer",
-      "published": "2026-11-27T15:09:40Z",
-      "actors": []
-    },
-    {
-      "title": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
-      "summary": "Forgotten virtual machines, unpatched servers, and excessive access permissions can create security blind spots across IT infrastructure. ISPsystem explains how centralized infrastructure management, access controls, and resource lifecycle automation can help reduce these risks. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/",
-      "source": "BleepingComputer",
-      "published": "2026-11-27T15:00:10Z",
-      "actors": []
-    },
-    {
-      "title": "Malwarebytes Antivirus: Get 50% off during Black Friday 2026",
-      "summary": "Malwarebytes' 2026 Black Friday and Cyber Monday sale is now live, offering 50% off security subscriptions for individuals, families, and small businesses, including its antivirus software, VPN, identity theft protection, and personal data removal services. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/",
-      "source": "BleepingComputer",
-      "published": "2026-11-27T14:22:06Z",
-      "actors": []
-    },
-    {
-      "title": "Japan’s education ministry discloses breach of government procurement system",
-      "summary": "Japan’s education ministry disclosed earlier this week that hackers breached its government procurement system, potentially exposing records containing business information and email addresses.",
-      "url": "https://therecord.media/japan-education-ministry-cyberattack",
-      "source": "The Record",
-      "published": "2026-11-27T14:15:00Z",
-      "actors": []
-    },
-    {
-      "title": "'God Mode' Flaws Could Wreak Border-Control Havoc",
-      "summary": "Attackers could have disrupted traveler entry into Nigeria, Ethiopia, Zambia, Sri Lanka, Fiji, and Ghana via several vulnerabilities in their online visa and immigration systems.",
-      "url": "https://www.darkreading.com/vulnerabilities-threats/god-mode-flaws-wreak-border-control-havoc",
-      "source": "Dark Reading",
-      "published": "2026-11-27T14:00:00Z",
-      "actors": []
-    },
-    {
-      "title": "Software giant SAP confirms cyber incident amid reports of source code breach",
-      "summary": "German software giant SAP confirmed a cybersecurity incident following reports that hackers infiltrated its software development infrastructure, potentially gaining access to the company’s source code.",
-      "url": "https://therecord.media/sap-germany-cyberattack-github",
-      "source": "The Record",
-      "published": "2026-11-27T13:15:00Z",
       "actors": []
     },
     {
@@ -320,14 +424,6 @@
       "actors": []
     },
     {
-      "title": "Cyberattack disrupts global news distribution platform at France’s AFP",
-      "summary": "French international news agency Agence France-Presse was hit by a cyberattack Thursday, forcing it to take offline one of its main platforms for distributing news content to media organizations worldwide.",
-      "url": "https://therecord.media/france-afp-hit-by-cyberattack",
-      "source": "The Record",
-      "published": "2026-11-27T00:00:00Z",
-      "actors": []
-    },
-    {
       "title": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
       "summary": "A website can look perfectly fine to the person running it. Log out, visit the same page, and things might look different. Something similar is happening with browser extensions, where even the way you find and install one can change what it does. Checking whether software works as expected only tells you so much.…",
       "url": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html",
@@ -369,7 +465,7 @@
     },
     {
       "title": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
-      "summary": "Drupal has warned of a new \"highly critical\" security flaw impacting Drupal core that it said has been exploited in the wild. The vulnerability, tracked as CVE-2026-136716 (CVSS score: N/A), has been described as a case of improper checking for unusual or exceptional conditions. It also relates to CVE-2026-132165 aka…",
+      "summary": "Drupal has warned of a new \"highly critical\" security flaw impacting Drupal core that it said has been exploited in the wild. The vulnerability, tracked as CVE-2026-136716 (CVSS score: 9.8), has been described as a case of improper checking for unusual or exceptional conditions. It also relates to CVE-2026-132165 aka…",
       "url": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
       "source": "The Hacker News",
       "published": "2026-11-26T07:02:34Z",
@@ -390,102 +486,6 @@
       "source": "The Hacker News",
       "published": "2026-11-26T03:48:52Z",
       "actors": []
-    },
-    {
-      "title": "Attackers Target .NET Developers With Poisoned Job Assessments",
-      "summary": "Researchers discovered 13 malicious NuGet packages as part of a fake recruitment campaign that spreads malware and gives attackers access to developers' machines.",
-      "url": "https://www.darkreading.com/threat-intelligence/attackers-net-developers-poisoned-job-assessments",
-      "source": "Dark Reading",
-      "published": "2026-11-25T15:48:04Z",
-      "actors": []
-    },
-    {
-      "title": "It's a Bot World. We're Just Living in It",
-      "summary": "Bot detection has become a losing game. Security teams need to limit privileged access for humans and their machine counterparts equally.",
-      "url": "https://www.darkreading.com/cyber-risk/bot-world-just-living",
-      "source": "Dark Reading",
-      "published": "2026-11-25T15:20:27Z",
-      "actors": []
-    },
-    {
-      "title": "Cyber Insurers See New Divide: AI Defense 'Haves' & 'Have Nots'",
-      "summary": "Dark Reading Confidential Episode 23: Cyber insurers share their view of the AI-driven threat landscape and how mounting challenges are putting pressure on both sides of the policy, leaving the current model unsustainable.",
-      "url": "https://www.darkreading.com/cybersecurity-operations/cyber-insurers-see-new-ai-divide",
-      "source": "Dark Reading",
-      "published": "2026-11-25T15:00:00Z",
-      "actors": []
-    },
-    {
-      "title": "AI Is Exposing Problems Security Has Lived With for Years",
-      "summary": "At Cyber Week 2026, conversations centered on how AI is cutting the time security teams have to respond to threats and exposing gaps in how organizations detect and fix risks.",
-      "url": "https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years",
-      "source": "Dark Reading",
-      "published": "2026-11-25T14:06:06Z",
-      "actors": []
-    },
-    {
-      "title": "Latin America Sees Cyberattacks on Ports, Pipelines & Manufacturing",
-      "summary": "From the Port of Santos in Brazil to a pipeline in Argentina, cyberattacks are increasingly affecting industrial systems throughout the region.",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/latin-america-cyberattacks-ports-pipelines-manufacturing",
-      "source": "Dark Reading",
-      "published": "2026-11-25T14:00:00Z",
-      "actors": []
-    },
-    {
-      "title": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
-      "summary": "Threat actors are actively exploiting two newly patched security flaws in GeoServer, according to watchTowr. The vulnerabilities in question are CVE-2026-120705 and CVE-2026-129243, details of which are below - CVE-2026-120705 (CVSS score: 8.6) - An arbitrary file read vulnerability that could enable an attacker to…",
-      "url": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html",
-      "source": "The Hacker News",
-      "published": "2026-11-25T12:48:54Z",
-      "actors": []
-    },
-    {
-      "title": "U.S. Treasury's Financial Crimes Agency Takes Some Systems Offline After Cyber Intrusion",
-      "summary": "The U.S. Treasury Department's Financial Crimes Enforcement Network (FinCEN) has been hit by a cybersecurity incident that resulted in \"unauthorized access to a limited subset of its systems,\" the bureau said on Tuesday. As a precaution, it has taken some systems offline. The bureau collects suspicious activity…",
-      "url": "https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html",
-      "source": "The Hacker News",
-      "published": "2026-11-25T12:30:08Z",
-      "actors": []
-    },
-    {
-      "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-      "summary": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2023-25914 Danfoss AK-SM 800A Series Path Traversal Vulnerability CVE-2023-25915 Danfoss AK-SM 800A Series Improper Input Validation Vulnerability CVE-2025-41450 Danfoss AK-SM 800A…",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog",
-      "source": "CISA Advisories",
-      "published": "2026-11-25T12:00:00Z",
-      "actors": []
-    },
-    {
-      "title": "Credential Remediation Is Slow When You Don’t Know What Will Break",
-      "summary": "TL;DR More than 64% still valid after four years: GitGuardian’s State of Secrets Sprawl 2026 found that most valid secrets discovered in 2022 still worked in January 2026, because teams stall on what a revoke will break. Validity-only triage misses 46% of critical secrets: Prioritize by impact instead, weighing what a…",
-      "url": "https://thehackernews.com/2026/11/credential-remediation-is-slow-when-you.html",
-      "source": "The Hacker News",
-      "published": "2026-11-25T11:51:48Z",
-      "actors": []
-    },
-    {
-      "title": "Drupal Fail2Install Exploit Details Emerge as Critical RCE Flaw Faces Active Exploitation",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added a critical flaw impacting Drupal to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to apply the fixes by November 27, 2026. The vulnerability, tracked as CVE-2026-132165 aka Fail2Install (CVSS score: 9.8),…",
-      "url": "https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html",
-      "source": "The Hacker News",
-      "published": "2026-11-25T11:23:26Z",
-      "actors": []
-    },
-    {
-      "title": "Ex-OpenAI Employee Accused of Bugging Company Offices Granted $1 Million Bail",
-      "summary": "A former OpenAI employee accused of concealing a covert recording device at the company's San Francisco offices will be allowed to be released from jail on a $1 million bond, a San Francisco federal court judge ruled Tuesday. Abdulrahman Alfozan, a 35-year-old Saudi national, was arrested on October 9, 2026, for…",
-      "url": "https://thehackernews.com/2026/11/ex-openai-employee-accused-of-bugging.html",
-      "source": "The Hacker News",
-      "published": "2026-11-25T10:43:07Z",
-      "actors": []
-    },
-    {
-      "title": "Hackers Exploited CVSS 10.0 Hex.pm RCE Flaw to Compromise 6 Package Registry Servers",
-      "summary": "An attacker ran operating system commands on Monday on six production servers of Hex.pm, the package registry that Elixir and Erlang developers fetch their dependencies from. The flaw used in the attack had been in the registry's code since February 2016, and the team that maintains the service had every server on a…",
-      "url": "https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html",
-      "source": "The Hacker News",
-      "published": "2026-11-25T09:06:59Z",
-      "actors": []
     }
   ],
   "threat_actors": [
@@ -502,6 +502,34 @@
     }
   ],
   "attack_surface": [
+    {
+      "cve": "CVE-2026-125160",
+      "title": "CVE-2026-125160 - TYPO3 CMS Information Disclosure Vulnerability",
+      "summary": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected configurations.",
+      "vendor": "TYPO3",
+      "product": "TYPO3 CMS",
+      "date_added": "2026-11-30",
+      "due_date": "2026-12-14",
+      "ransomware": "Unknown",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160",
+      "source": "CISA KEV",
+      "published": "2026-11-30T00:00:00Z",
+      "actors": []
+    },
+    {
+      "cve": "CVE-2026-61500",
+      "title": "CVE-2026-61500 - Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+      "summary": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via…",
+      "vendor": "Rejetto",
+      "product": "HTTP File Server (HFS)",
+      "date_added": "2026-11-30",
+      "due_date": "2026-12-03",
+      "ransomware": "Unknown",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500",
+      "source": "CISA KEV",
+      "published": "2026-11-30T00:00:00Z",
+      "actors": []
+    },
     {
       "cve": "CVE-2026-120705",
       "title": "CVE-2026-120705 - OSGeo GeoServer XML Injection Vulnerability",
@@ -1310,34 +1338,6 @@
       "due_date": "2026-10-23",
       "ransomware": "Unknown",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-96654",
-      "source": "CISA KEV",
-      "published": "2026-10-20T00:00:00Z",
-      "actors": []
-    },
-    {
-      "cve": "CVE-2026-96652",
-      "title": "CVE-2026-96652 - Plex Media Server Server-Side Request Forgery (SSRF) Vulnerability",
-      "summary": "Plex Media Server contains a server-side request forgery (SSRF) vulnerability which could allow an attacker using any X-Plex-Token value to include a full URL in the 'protocol' parameter and force the Plex server to POST to the attacker's chosen destination. This vulnerability can be chained with CVE-2026-96654,…",
-      "vendor": "Plex",
-      "product": "Media Server",
-      "date_added": "2026-10-20",
-      "due_date": "2026-11-03",
-      "ransomware": "Unknown",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-96652",
-      "source": "CISA KEV",
-      "published": "2026-10-20T00:00:00Z",
-      "actors": []
-    },
-    {
-      "cve": "CVE-2026-110936",
-      "title": "CVE-2026-110936 - Siemens Software Center Uncontrolled Search Path Element Vulnerability",
-      "summary": "Siemens Software Center contains an uncontrolled search path element vulnerability that could allow an authenticated local attacker to place a specially crafted DLL in a directory that the application searches, leading to arbitrary code execution with the privileges of the affected application.",
-      "vendor": "Siemens",
-      "product": "Software Center",
-      "date_added": "2026-10-20",
-      "due_date": "2026-11-03",
-      "ransomware": "Unknown",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110936",
       "source": "CISA KEV",
       "published": "2026-10-20T00:00:00Z",
       "actors": []
