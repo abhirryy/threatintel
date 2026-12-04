@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T10:10:49Z",
+  "generated_at": "2026-12-04T19:05:34Z",
   "next_update_hint": "every 3 hours",
   "counts": {
     "osint_news": 150,
@@ -7,6 +7,158 @@
     "attack_surface": 60
   },
   "osint_news": [
+    {
+      "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+      "summary": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+      "source": "BleepingComputer",
+      "published": "2026-12-04T18:09:49Z",
+      "actors": []
+    },
+    {
+      "title": "DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment",
+      "summary": "The Department of Justice issued guidance on how it expects corporations to handle use of artificial intelligence and comply with existing laws while also making clear that it will not act as a “general regulator” of AI development or deployment.",
+      "url": "https://therecord.media/artificial-intelligence-doj-regulation",
+      "source": "The Record",
+      "published": "2026-12-04T17:30:00Z",
+      "actors": []
+    },
+    {
+      "title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
+      "summary": "About two weeks ago, the \"Java4Shell\" vulnerability was announced and patched (CVE-2026-114938). This memory corruption vulnerability in Java&#;x26;#;39;s BASE64 decoder can be exploited by passing specially crafted BASE64 strings to a Java application. Web applications do, of course, love to use BASE64, and are often…",
+      "url": "https://isc.sans.edu/diary/rss/33576",
+      "source": "SANS Internet Storm Center",
+      "published": "2026-12-04T17:26:31Z",
+      "actors": []
+    },
+    {
+      "title": "DoorDash says AI tools used to steal user data",
+      "summary": "DoorDash said cybercriminals stole names, phone numbers and addresses of customers but did not gain access to “full” bank account details, payment card information or passwords.",
+      "url": "https://therecord.media/doordash-data-breach-used-ai-tools",
+      "source": "The Record",
+      "published": "2026-12-04T16:47:00Z",
+      "actors": []
+    },
+    {
+      "title": "November's Outages Are a Resilience Wake-up Call",
+      "summary": "From the FAA to Microsoft, a month of major outages traces back to authorized changes gone wrong, exposing how fragile networks remain against their own upgrades.",
+      "url": "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
+      "source": "Dark Reading",
+      "published": "2026-12-04T16:25:19Z",
+      "actors": []
+    },
+    {
+      "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+      "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind, supports more than 50 commands, according to a detailed technical report published…",
+      "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+      "source": "The Hacker News",
+      "published": "2026-12-04T16:16:11Z",
+      "actors": []
+    },
+    {
+      "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+      "summary": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+      "source": "BleepingComputer",
+      "published": "2026-12-04T15:00:10Z",
+      "actors": []
+    },
+    {
+      "title": "Who's Responsible for the AI Agents Running in Your Network?",
+      "summary": "If no one can explain who authorized an agent, what it can change, how to stop it, and who owns the consequences, it's not ready to deploy.",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network",
+      "source": "Dark Reading",
+      "published": "2026-12-04T15:00:00Z",
+      "actors": []
+    },
+    {
+      "title": "Texas investigating cyberattack on state environmental agency",
+      "summary": "Texas cybersecurity officials are investigating a cyberattack on the Texas Commission on Environmental Quality that has caused outages at the agency’s offices.",
+      "url": "https://therecord.media/texas-cyberattack-environmental-outage",
+      "source": "The Record",
+      "published": "2026-12-04T15:00:00Z",
+      "actors": []
+    },
+    {
+      "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+      "summary": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+      "source": "BleepingComputer",
+      "published": "2026-12-04T14:15:23Z",
+      "actors": []
+    },
+    {
+      "title": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
+      "summary": "US government agencies, tech companies, and cybersecurity experts warn of new weaknesses in widespread encryption standards, though the details remain unclear.",
+      "url": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
+      "source": "Dark Reading",
+      "published": "2026-12-04T14:14:58Z",
+      "actors": []
+    },
+    {
+      "title": "Polish public health institute restricts IT access after cyber incident",
+      "summary": "A November 30 incident forced the Poland's National Public Health Institute to take down connections with some external services.",
+      "url": "https://therecord.media/polish-national-public-health-institute-cyber-disruption",
+      "source": "The Record",
+      "published": "2026-12-04T14:13:00Z",
+      "actors": []
+    },
+    {
+      "title": "Chrome to ditch widely used cryptography as rumors of ‘break’ circulate",
+      "summary": "Google announced that the Chrome web browser will stop trusting certificates issued using one of the internet’s most widely used cryptographic algorithms, amid broader concerns about new unconfirmed cryptographic vulnerabilities.",
+      "url": "https://therecord.media/cryptography-google-chrome-security",
+      "source": "The Record",
+      "published": "2026-12-04T14:00:00Z",
+      "actors": []
+    },
+    {
+      "title": "OpenEMR healthcare software bugs exploited for credential theft",
+      "summary": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+      "source": "BleepingComputer",
+      "published": "2026-12-04T13:05:24Z",
+      "actors": []
+    },
+    {
+      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+      "summary": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed. Operation ShadowCloud is the moniker assigned to a cyber attack…",
+      "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+      "source": "The Hacker News",
+      "published": "2026-12-04T12:02:04Z",
+      "actors": []
+    },
+    {
+      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+      "summary": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions. The company says it will stop sending prompts like these. It described the responses on…",
+      "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+      "source": "The Hacker News",
+      "published": "2026-12-04T11:36:14Z",
+      "actors": []
+    },
+    {
+      "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+      "summary": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code was supposed to slow it down. The opposite happened. Researchers…",
+      "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+      "source": "The Hacker News",
+      "published": "2026-12-04T11:01:47Z",
+      "actors": []
+    },
+    {
+      "title": "Hackers now exploiting critical Veeam flaws patched in August",
+      "summary": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+      "source": "BleepingComputer",
+      "published": "2026-12-04T10:50:25Z",
+      "actors": []
+    },
+    {
+      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page…",
+      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+      "source": "The Hacker News",
+      "published": "2026-12-04T09:56:39Z",
+      "actors": []
+    },
     {
       "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
       "summary": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with billions of impressions. [...]",
@@ -104,6 +256,14 @@
       "actors": []
     },
     {
+      "title": "AWS Announces New Continuum Capabilities to Boost AI Security",
+      "summary": "At AWS Re:Invent, Amazon Web Services unveiled security features previously available only to organizations in Glasswing or Daybreak, making them accessible to enterprises.",
+      "url": "https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent",
+      "source": "Dark Reading",
+      "published": "2026-12-03T21:47:22Z",
+      "actors": []
+    },
+    {
       "title": "American Bar Association battles AI-powered cyberattack",
       "summary": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]",
       "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
@@ -136,14 +296,6 @@
       "actors": []
     },
     {
-      "title": "European Commission: Meta likely broke the law by allowing scam ads",
-      "summary": "An initial assessment by European authorities found that Meta repeatedly failed to protect users from scam ads on Instagram and Facebook.",
-      "url": "https://therecord.media/ec-says-meta-likely-broke-law-scam-ads",
-      "source": "The Record",
-      "published": "2026-12-03T20:18:00Z",
-      "actors": []
-    },
-    {
       "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
       "summary": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]",
       "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
@@ -165,14 +317,6 @@
       "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
       "source": "The Hacker News",
       "published": "2026-12-03T17:45:35Z",
-      "actors": []
-    },
-    {
-      "title": "Port of Rotterdam investigating theft of employee data",
-      "summary": "The Port of Rotterdam said it recently suffered a cyberattack that gave hackers access to the personal information of its employees.",
-      "url": "https://therecord.media/rotterdam-port-cyberattack-data",
-      "source": "The Record",
-      "published": "2026-12-03T17:45:00Z",
       "actors": []
     },
     {
@@ -200,22 +344,6 @@
       "actors": []
     },
     {
-      "title": "Cyberattack on French bank BRED exposes customer data, disrupts transactions",
-      "summary": "French cooperative bank BRED Banque Populaire temporarily suspended online banking services and restricted financial transactions following a cyberattack that exposed customers’ personal and banking information.",
-      "url": "https://therecord.media/france-cyberattack-bred-breach",
-      "source": "The Record",
-      "published": "2026-12-03T16:15:00Z",
-      "actors": []
-    },
-    {
-      "title": "UK cyber agency confirms new encryption threat, separate from Anthropic research",
-      "summary": "Britain’s National Cyber Security Centre said that a new threat to encryption affects algorithms “currently in use” and is independent from the theoretical attack on next-generation cryptography Anthropic warned about this week.",
-      "url": "https://therecord.media/uk-cryptography-cyber-encryption",
-      "source": "The Record",
-      "published": "2026-12-03T15:15:00Z",
-      "actors": []
-    },
-    {
       "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
       "summary": "ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain. [...]",
       "url": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
@@ -237,22 +365,6 @@
       "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
       "source": "The Hacker News",
       "published": "2026-12-03T14:13:09Z",
-      "actors": []
-    },
-    {
-      "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
-      "summary": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction from the target. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
-      "source": "BleepingComputer",
-      "published": "2026-12-03T13:30:00Z",
-      "actors": []
-    },
-    {
-      "title": "UK moves forward on ransomware ban, waters down reporting requirements",
-      "summary": "Britain will move forward with a plan to ban hospitals, schools, councils and critical infrastructure operators from making ransomware payments while scaling back previous plans to force victims to report such attacks.",
-      "url": "https://therecord.media/ransomware-united-kingdom-ban",
-      "source": "The Record",
-      "published": "2026-12-03T13:30:00Z",
       "actors": []
     },
     {
@@ -280,35 +392,11 @@
       "actors": []
     },
     {
-      "title": "UK announces ransomware payment ban for public sector orgs",
-      "summary": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
-      "source": "BleepingComputer",
-      "published": "2026-12-03T11:33:14Z",
-      "actors": []
-    },
-    {
-      "title": "Microsoft: November Windows updates break Autodesk cloud sync",
-      "summary": "Microsoft says Autodesk users are experiencing cloud sync errors after installing the November 2026 Windows 11 security update (KB5132061) or hotpatch (KB5132043). [...]",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
-      "source": "BleepingComputer",
-      "published": "2026-12-03T10:20:08Z",
-      "actors": []
-    },
-    {
       "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
       "summary": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The flaw, tracked as CVE-2026-137330 and named vBulletin2Shell, was fixed in a November 19 update, and security researcher Duarte Santos…",
       "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
       "source": "The Hacker News",
       "published": "2026-12-03T09:33:45Z",
-      "actors": []
-    },
-    {
-      "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
-      "summary": "The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
-      "source": "BleepingComputer",
-      "published": "2026-12-03T09:08:34Z",
       "actors": []
     },
     {
@@ -325,14 +413,6 @@
       "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
       "source": "The Hacker News",
       "published": "2026-12-03T08:56:46Z",
-      "actors": []
-    },
-    {
-      "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
-      "summary": "Microsoft has confirmed that Windows 11 updates released since October 2026 are causing boot issues on systems with outdated PxHlpa64.sys drivers. [...]",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
-      "source": "BleepingComputer",
-      "published": "2026-12-03T07:25:58Z",
       "actors": []
     },
     {
@@ -405,86 +485,6 @@
       "url": "https://isc.sans.edu/diary/rss/33562",
       "source": "SANS Internet Storm Center",
       "published": "2026-12-02T19:03:55Z",
-      "actors": []
-    },
-    {
-      "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
-      "summary": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85 flaws the company disclosed yesterday in the quarterly release's security notes, and a device is protected once it runs…",
-      "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
-      "source": "The Hacker News",
-      "published": "2026-12-02T15:30:43Z",
-      "actors": []
-    },
-    {
-      "title": "Lawmakers Probe Data Security at ID Verification Firms",
-      "summary": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study examining…",
-      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-      "source": "Krebs on Security",
-      "published": "2026-12-02T15:17:48Z",
-      "actors": []
-    },
-    {
-      "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
-      "summary": "Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could allow an attacker to seize control of affected devices and access sensitive information. The vulnerabilities are listed below -…",
-      "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
-      "source": "The Hacker News",
-      "published": "2026-12-02T14:57:04Z",
-      "actors": []
-    },
-    {
-      "title": "Artex Flaw Turns Websites Into Platforms for Attacker Commands",
-      "summary": "A prompt-injection vulnerability in the AI penetration testing tool enables the execution of shell commands through malicious instructions on a website.",
-      "url": "https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands",
-      "source": "Dark Reading",
-      "published": "2026-12-02T14:46:10Z",
-      "actors": []
-    },
-    {
-      "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
-      "summary": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution. The vulnerability, tracked as CVE-2026-124827 (CVSS score: 9.0), has been codenamed Django4shell by Mohamed K.…",
-      "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
-      "source": "The Hacker News",
-      "published": "2026-12-02T13:30:23Z",
-      "actors": []
-    },
-    {
-      "title": "Defense Critical Infrastructure Community Coordination Guide",
-      "summary": "Military installations depend on critical infrastructure—including electricity, water, transportation, communications, fuel and other essential services—often owned and operated by private utilities, commercial partners, and local government. This guide, developed by the U.S. Army, Cybersecurity and Infrastructure…",
-      "url": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
-      "source": "CISA Advisories",
-      "published": "2026-12-02T12:00:00Z",
-      "actors": []
-    },
-    {
-      "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
-      "summary": "Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected to start using new tools. It rarely starts from the bottom up, and that gap shapes how those teams think about security.…",
-      "url": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
-      "source": "The Hacker News",
-      "published": "2026-12-02T11:30:00Z",
-      "actors": []
-    },
-    {
-      "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
-      "summary": "Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote server. Campaigns distributing the malware have targeted Android device users in Romania and the U.A.E. toward the end of…",
-      "url": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
-      "source": "The Hacker News",
-      "published": "2026-12-02T09:26:17Z",
-      "actors": []
-    },
-    {
-      "title": "API Security Weaknesses Trigger Massive Welfare Fraud in South Africa",
-      "summary": "Fraudsters used an insecure application process to claim nearly half of all accounts for young adults on one Social Security program.",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa",
-      "source": "Dark Reading",
-      "published": "2026-12-02T07:00:00Z",
-      "actors": []
-    },
-    {
-      "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
-      "summary": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI. \"The techniques were largely familiar, but the operation placed PHP shells on three peer…",
-      "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
-      "source": "The Hacker News",
-      "published": "2026-12-02T06:22:12Z",
       "actors": []
     }
   ],
