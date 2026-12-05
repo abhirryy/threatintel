@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T01:45:28Z",
+  "generated_at": "2026-12-05T09:51:26Z",
   "next_update_hint": "every 3 hours",
   "counts": {
     "osint_news": 150,
@@ -7,6 +7,22 @@
     "attack_surface": 60
   },
   "osint_news": [
+    {
+      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+      "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno. The spyware, dubbed UltraMob, was available on the app marketplace…",
+      "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+      "source": "The Hacker News",
+      "published": "2026-12-05T05:55:22Z",
+      "actors": []
+    },
+    {
+      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch…",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+      "source": "The Hacker News",
+      "published": "2026-12-05T05:51:09Z",
+      "actors": []
+    },
     {
       "title": "G.SKILL website hacked to distribute malware in software downloads",
       "summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
@@ -469,22 +485,6 @@
       "url": "https://isc.sans.edu/diary/rss/33572",
       "source": "SANS Internet Storm Center",
       "published": "2026-12-03T02:00:03Z",
-      "actors": []
-    },
-    {
-      "title": "Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats",
-      "summary": "Gamers who took the bait were directed to download information-stealing malware disguised as cheats and tools for popular games.",
-      "url": "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats",
-      "source": "Dark Reading",
-      "published": "2026-12-02T21:57:23Z",
-      "actors": []
-    },
-    {
-      "title": "Fast but Noisy CyberStrikeAI-Assisted Attack Hits ISP",
-      "summary": "AI agents hit subscriber data in seven minutes, but that same speed and adaptation also left a bigger footprint for defenders to catch.",
-      "url": "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp",
-      "source": "Dark Reading",
-      "published": "2026-12-02T20:53:15Z",
       "actors": []
     }
   ],
