@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T19:05:34Z",
+  "generated_at": "2026-12-05T01:45:28Z",
   "next_update_hint": "every 3 hours",
   "counts": {
     "osint_news": 150,
@@ -7,6 +7,38 @@
     "attack_surface": 60
   },
   "osint_news": [
+    {
+      "title": "G.SKILL website hacked to distribute malware in software downloads",
+      "summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+      "source": "BleepingComputer",
+      "published": "2026-12-04T21:56:42Z",
+      "actors": []
+    },
+    {
+      "title": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
+      "summary": "The ABA said its website has been subject to 'a high volume of AI-powered malicious activity\" since November 24, and has no time frame for restoration.",
+      "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
+      "source": "The Record",
+      "published": "2026-12-04T21:00:00Z",
+      "actors": []
+    },
+    {
+      "title": "Millions of PLCs At Risk From 40 New CODESYS Bugs",
+      "summary": "Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical machinery to attacks, and patching isn't a simple solution.",
+      "url": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
+      "source": "Dark Reading",
+      "published": "2026-12-04T20:39:25Z",
+      "actors": []
+    },
+    {
+      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+      "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+      "source": "BleepingComputer",
+      "published": "2026-12-04T19:18:19Z",
+      "actors": []
+    },
     {
       "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
       "summary": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]",
@@ -104,14 +136,6 @@
       "actors": []
     },
     {
-      "title": "Chrome to ditch widely used cryptography as rumors of ‘break’ circulate",
-      "summary": "Google announced that the Chrome web browser will stop trusting certificates issued using one of the internet’s most widely used cryptographic algorithms, amid broader concerns about new unconfirmed cryptographic vulnerabilities.",
-      "url": "https://therecord.media/cryptography-google-chrome-security",
-      "source": "The Record",
-      "published": "2026-12-04T14:00:00Z",
-      "actors": []
-    },
-    {
       "title": "OpenEMR healthcare software bugs exploited for credential theft",
       "summary": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
       "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
@@ -125,6 +149,14 @@
       "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
       "source": "The Hacker News",
       "published": "2026-12-04T12:02:04Z",
+      "actors": []
+    },
+    {
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-80325 Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability CVE-2026-80326 Ping Identity PingIDM Improper Preservation of Permissions…",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "source": "CISA Advisories",
+      "published": "2026-12-04T12:00:00Z",
       "actors": []
     },
     {
@@ -344,22 +376,6 @@
       "actors": []
     },
     {
-      "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
-      "summary": "ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
-      "source": "BleepingComputer",
-      "published": "2026-12-03T15:01:11Z",
-      "actors": []
-    },
-    {
-      "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
-      "summary": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
-      "source": "BleepingComputer",
-      "published": "2026-12-03T14:14:17Z",
-      "actors": []
-    },
-    {
       "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
       "summary": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality sector in Europe. \"Instead of a bogus MSI installer, the infostealer now arrives as a heavily…",
       "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
@@ -470,22 +486,6 @@
       "source": "Dark Reading",
       "published": "2026-12-02T20:53:15Z",
       "actors": []
-    },
-    {
-      "title": "SSH Bots Are Guessing Passwords for AI Agents' Accounts, (Wed, Dec 2nd)",
-      "summary": "People who&#;x26;#;39;ve set up an AI agent on a Linux server in 2026 may have created a local account for it using the account name from a setup guide. Bots that guess SSH passwords on %%port:22%% have been trying two of those usernames, claude and openclaw , far more often than before.",
-      "url": "https://isc.sans.edu/diary/rss/33570",
-      "source": "SANS Internet Storm Center",
-      "published": "2026-12-02T20:15:39Z",
-      "actors": []
-    },
-    {
-      "title": "When a \"significant\" cryptographic weakness is not a critical cyber security issue, (Tue, Dec 1st)",
-      "summary": "Over the past couple of months, we've seen quite a few examples of AI-assisted research yielding results, which had previously eluded human researchers â€“ whether in the form of identification of vulnerabilities in the Linux kernel[ 1 ], discovery of new exploitation vectors for vulnerabilities in PHP[ 2 ], or â€“…",
-      "url": "https://isc.sans.edu/diary/rss/33562",
-      "source": "SANS Internet Storm Center",
-      "published": "2026-12-02T19:03:55Z",
-      "actors": []
     }
   ],
   "threat_actors": [
@@ -502,6 +502,48 @@
     }
   ],
   "attack_surface": [
+    {
+      "cve": "CVE-2026-139934",
+      "title": "CVE-2026-139934 - Microsoft Azure API Management Incorrect Authorization Vulnerability",
+      "summary": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.",
+      "vendor": "Microsoft",
+      "product": "Azure API Management (APIM)",
+      "date_added": "2026-12-04",
+      "due_date": "2026-12-07",
+      "ransomware": "Unknown",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
+      "source": "CISA KEV",
+      "published": "2026-12-04T00:00:00Z",
+      "actors": []
+    },
+    {
+      "cve": "CVE-2026-80325",
+      "title": "CVE-2026-80325 - Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+      "summary": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application.",
+      "vendor": "Ping Identity",
+      "product": "PingIDM",
+      "date_added": "2026-12-04",
+      "due_date": "2026-12-07",
+      "ransomware": "Unknown",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325",
+      "source": "CISA KEV",
+      "published": "2026-12-04T00:00:00Z",
+      "actors": []
+    },
+    {
+      "cve": "CVE-2026-80326",
+      "title": "CVE-2026-80326 - Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+      "summary": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
+      "vendor": "Ping Identity",
+      "product": "PingIDM",
+      "date_added": "2026-12-04",
+      "due_date": "2026-12-07",
+      "ransomware": "Unknown",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326",
+      "source": "CISA KEV",
+      "published": "2026-12-04T00:00:00Z",
+      "actors": []
+    },
     {
       "cve": "CVE-2026-87887",
       "title": "CVE-2026-87887 - Acronis Acronis Backup Incorrect Authorization Vulnerability",
@@ -1298,48 +1340,6 @@
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110447",
       "source": "CISA KEV",
       "published": "2026-10-23T00:00:00Z",
-      "actors": []
-    },
-    {
-      "cve": "CVE-2026-106931",
-      "title": "CVE-2026-106931 - EG Secure Solutions SiteGuard Server Edition OS Command Injection Vulnerability",
-      "summary": "EG Secure Solutions SiteGuard Server Edition contains an OS command injection vulnerability which may allow an attacker to execute arbitrary OS commands with root or SYSTEM privileges on the system running the affected product.",
-      "vendor": "EG Secure Solutions",
-      "product": "SiteGuard Server Edition",
-      "date_added": "2026-10-20",
-      "due_date": "2026-10-23",
-      "ransomware": "Unknown",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-106931",
-      "source": "CISA KEV",
-      "published": "2026-10-20T00:00:00Z",
-      "actors": []
-    },
-    {
-      "cve": "CVE-2026-96656",
-      "title": "CVE-2026-96656 - Plex Media Server External Control of File Name or Path Vulnerability",
-      "summary": "Plex Media Server contains an external control of file name or path vulnerability which can allow an admin user to write arbitrary files that may be executed on load. This vulnerability can be chained with CVE-2026-96652, CVE-2026-96654, and CVE-2026-96655.",
-      "vendor": "Plex",
-      "product": "Media Server",
-      "date_added": "2026-10-20",
-      "due_date": "2026-10-23",
-      "ransomware": "Unknown",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-96656",
-      "source": "CISA KEV",
-      "published": "2026-10-20T00:00:00Z",
-      "actors": []
-    },
-    {
-      "cve": "CVE-2026-96655",
-      "title": "CVE-2026-96655 - Plex Media Server Server-Side Request Forgery (SSRF) Vulnerability",
-      "summary": "Plex Media Server contains a server-side request forgery (SSRF) vulnerability that could allow an authenticated user to request arbitrary internal or external addresses via the '/video/:/transcode/universal' path parameter. This vulnerability can be chained with CVE-2026-96652, CVE-2026-96654, and CVE-2026-96656.",
-      "vendor": "Plex",
-      "product": "Media Server",
-      "date_added": "2026-10-20",
-      "due_date": "2026-11-03",
-      "ransomware": "Unknown",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-96655",
-      "source": "CISA KEV",
-      "published": "2026-10-20T00:00:00Z",
       "actors": []
     }
   ]
