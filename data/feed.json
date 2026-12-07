@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T23:15:19Z",
+  "generated_at": "2026-12-07T04:20:25Z",
   "next_update_hint": "every 3 hours",
   "counts": {
     "osint_news": 150,
@@ -7,6 +7,14 @@
     "attack_surface": 60
   },
   "osint_news": [
+    {
+      "title": "ISC Stormcast For Monday, December 7th, 2026 https://isc.sans.edu/podcastdetail/10206, (Mon, Dec 7th)",
+      "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+      "url": "https://isc.sans.edu/diary/rss/33580",
+      "source": "SANS Internet Storm Center",
+      "published": "2026-12-07T02:15:11Z",
+      "actors": []
+    },
     {
       "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
       "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
@@ -477,14 +485,6 @@
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
       "source": "CISA Advisories",
       "published": "2026-12-03T12:00:00Z",
-      "actors": []
-    },
-    {
-      "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
-      "summary": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The flaw, tracked as CVE-2026-137330 and named vBulletin2Shell, was fixed in a November 19 update, and security researcher Duarte Santos…",
-      "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
-      "source": "The Hacker News",
-      "published": "2026-12-03T09:33:45Z",
       "actors": []
     }
   ],
