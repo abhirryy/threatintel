@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T04:46:16Z",
+  "generated_at": "2026-12-08T16:00:15Z",
   "next_update_hint": "every 3 hours",
   "counts": {
     "osint_news": 150,
@@ -7,6 +7,134 @@
     "attack_surface": 60
   },
   "osint_news": [
+    {
+      "title": "Farm equipment giant AGCO reports business and manufacturing disruption after cyberattack",
+      "summary": "Georgia-based AGCO reported to the SEC that a cyberattack has shut down PTx — its flagship smart farming and autonomous system — since November.",
+      "url": "https://therecord.media/agco-agriculture-company-ptx-hacked",
+      "source": "The Record",
+      "published": "2026-12-08T15:45:00Z",
+      "actors": []
+    },
+    {
+      "title": "California lawmakers push aggressive new AI safety legislation",
+      "summary": "The bill, released at the start of the state’s new legislative session, mandates that AI developers publish periodic reports documenting how much time they spend on model safety efforts and retain independent third-parties to assess them.",
+      "url": "https://therecord.media/california-lawmakers-push-ai-safety-legislation",
+      "source": "The Record",
+      "published": "2026-12-08T15:08:00Z",
+      "actors": []
+    },
+    {
+      "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+      "summary": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain attacks, limit their impact, and safely recover affected systems. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
+      "source": "BleepingComputer",
+      "published": "2026-12-08T15:01:11Z",
+      "actors": []
+    },
+    {
+      "title": "South Africa port operator declares Force Majeure after cyberattack",
+      "summary": "Transnet Port Terminals (TPT) said in a statement that malicious software discovered on Friday prompted them to take the NAVIS terminal operating system offline.",
+      "url": "https://therecord.media/south-africa-port-operator-declares-force-majeure-cyberattack",
+      "source": "The Record",
+      "published": "2026-12-08T14:47:00Z",
+      "actors": []
+    },
+    {
+      "title": "NYC pension fund says vendor incident exposed member data",
+      "summary": "NYCERS, the largest municipal public employee retirement system in the U.S., confirmed claims made over the weekend by a ransomware gang.",
+      "url": "https://therecord.media/nyc-pension-fund-says-vendor-incident-exposed-data",
+      "source": "The Record",
+      "published": "2026-12-08T14:41:00Z",
+      "actors": []
+    },
+    {
+      "title": "Cyber insurance giant Munich Re goes offline worldwide after attacks",
+      "summary": "Munich Re said it detected and managed cyberattacks targeting “several group entities” last week, and that it took their systems offline as a precaution. It has initiated a \"controlled restart\" this week.",
+      "url": "https://therecord.media/munich-re-cyber-insurance-offline",
+      "source": "The Record",
+      "published": "2026-12-08T14:40:00Z",
+      "actors": []
+    },
+    {
+      "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+      "summary": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed open-source pentesting tools built for defenders and pointed them at real organizations. See what your web app exposes.…",
+      "url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+      "source": "The Hacker News",
+      "published": "2026-12-08T11:39:46Z",
+      "actors": []
+    },
+    {
+      "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
+      "source": "BleepingComputer",
+      "published": "2026-12-08T11:35:20Z",
+      "actors": []
+    },
+    {
+      "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+      "summary": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead. The bug, tracked as CVE-2026-143532, was announced on the kernel's CVE list at the close of a two-week…",
+      "url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+      "source": "The Hacker News",
+      "published": "2026-12-08T11:20:18Z",
+      "actors": []
+    },
+    {
+      "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+      "summary": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. One of the most significant upgrades coming to Android 18 is the introduction of protections against near-field communication (NFC) relay attacks, which are…",
+      "url": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+      "source": "The Hacker News",
+      "published": "2026-12-08T10:49:13Z",
+      "actors": []
+    },
+    {
+      "title": "Australia Post discloses data breach affecting 5 million customers",
+      "summary": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+      "source": "BleepingComputer",
+      "published": "2026-12-08T09:57:06Z",
+      "actors": []
+    },
+    {
+      "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+      "summary": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products. The move follows an attack late last week in which the infrastructure software maker's own automation accounts were used to run credential-stealing code in its…",
+      "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+      "source": "The Hacker News",
+      "published": "2026-12-08T08:48:17Z",
+      "actors": []
+    },
+    {
+      "title": "Woolworths shuts down website, online shopping after new breach",
+      "summary": "Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security breach. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
+      "source": "BleepingComputer",
+      "published": "2026-12-08T08:38:40Z",
+      "actors": []
+    },
+    {
+      "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+      "summary": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam. Scam Alert \"warns you when a message from someone you don't know might be a scam,\" WhatsApp said in a blog post. \"Scam Alert will pause the chat and give you more…",
+      "url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+      "source": "The Hacker News",
+      "published": "2026-12-08T07:44:42Z",
+      "actors": []
+    },
+    {
+      "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+      "summary": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event.\" [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+      "source": "BleepingComputer",
+      "published": "2026-12-08T07:36:09Z",
+      "actors": []
+    },
+    {
+      "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, tracked as CVE-2026-145693 (CVSS score: 9.3), has been described as a…",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+      "source": "The Hacker News",
+      "published": "2026-12-08T06:10:57Z",
+      "actors": []
+    },
     {
       "title": "ISC Stormcast For Tuesday, December 8th, 2026 https://isc.sans.edu/podcastdetail/10208, (Tue, Dec 8th)",
       "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
@@ -64,14 +192,6 @@
       "actors": []
     },
     {
-      "title": "Under pressure from Australia, Meta says it has removed 1.5 million under-16 accounts",
-      "summary": "A year into Australia's trailblazing ban of social media usage by children under 16, Meta says it's blocked more than a million accounts.",
-      "url": "https://therecord.media/australia-under-16-social-media-ban-meta",
-      "source": "The Record",
-      "published": "2026-12-07T20:44:00Z",
-      "actors": []
-    },
-    {
       "title": "LG Energy Solution cyberattack disrupts global production",
       "summary": "LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [...]",
       "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
@@ -112,14 +232,6 @@
       "actors": []
     },
     {
-      "title": "UN Refugee Agency says 660,000 impacted by data breach",
-      "summary": "A UNHCR spokesperson told Recorded Future News that the data includes “names, email, employment and other personal details and, for some people, information about their health and the care they received.”",
-      "url": "https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees",
-      "source": "The Record",
-      "published": "2026-12-07T16:22:00Z",
-      "actors": []
-    },
-    {
       "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
       "summary": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in this week's security news. What's worth paying attention to is how…",
       "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
@@ -152,35 +264,11 @@
       "actors": []
     },
     {
-      "title": "Greece takes tax portal offline amid investigation into cyberattack",
-      "summary": "Greece’s online tax portal, myAADE, was temporarily taken offline for nearly three hours on Saturday. Officials have so far found no evidence that citizens’ personal data was leaked.",
-      "url": "https://therecord.media/greece-tax-portal-myaade-disruption",
-      "source": "The Record",
-      "published": "2026-12-07T14:32:00Z",
-      "actors": []
-    },
-    {
-      "title": "Reddit agrees to nearly $19 million fine over alleged UK online child safety violations",
-      "summary": "The social media platform Reddit has agreed to abandon its appeal to overturn a nearly $19 million fine from the U.K.’s data protection regulator for allegedly failing to protect children from harm.",
-      "url": "https://therecord.media/reddit-online-safety-uk-fine",
-      "source": "The Record",
-      "published": "2026-12-07T14:30:00Z",
-      "actors": []
-    },
-    {
       "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
       "summary": "Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change tactics mid-intrusion, move low and slow, or distribute activity across alerts that nobody has time…",
       "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
       "source": "The Hacker News",
       "published": "2026-12-07T13:44:30Z",
-      "actors": []
-    },
-    {
-      "title": "Battery giant LG Energy Solution restarts some factories after cyberattack halts production",
-      "summary": "South Korean battery giant LG Energy Solution said it is gradually resuming production at its factories after a cyberattack forced the company to halt manufacturing operations worldwide.",
-      "url": "https://therecord.media/lg-energy-cyberattack-factories",
-      "source": "The Record",
-      "published": "2026-12-07T13:00:00Z",
       "actors": []
     },
     {
@@ -232,14 +320,6 @@
       "actors": []
     },
     {
-      "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
-      "summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "published": "2026-12-07T08:30:41Z",
-      "actors": []
-    },
-    {
       "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
       "summary": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, China, and Sri Lanka. Targets of the…",
       "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
@@ -272,43 +352,11 @@
       "actors": []
     },
     {
-      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
-      "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
-      "source": "BleepingComputer",
-      "published": "2026-12-06T21:27:55Z",
-      "actors": []
-    },
-    {
       "title": "Wireshark 5.0.0 Released, (Sun, Dec 6th)",
       "summary": "A new major Wireshark version was released: version 5 .",
       "url": "https://isc.sans.edu/diary/rss/33578",
       "source": "SANS Internet Storm Center",
       "published": "2026-12-06T21:21:01Z",
-      "actors": []
-    },
-    {
-      "title": "Liberty Mutual investigates data breach after hackers email customers",
-      "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
-      "source": "BleepingComputer",
-      "published": "2026-12-06T21:01:30Z",
-      "actors": []
-    },
-    {
-      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
-      "summary": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
-      "source": "BleepingComputer",
-      "published": "2026-12-06T18:36:49Z",
-      "actors": []
-    },
-    {
-      "title": "FBI urges automated defenses against AI-powered cyberattacks",
-      "summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
-      "source": "BleepingComputer",
-      "published": "2026-12-06T17:23:14Z",
       "actors": []
     },
     {
@@ -437,54 +485,6 @@
       "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
       "source": "The Hacker News",
       "published": "2026-12-04T12:02:04Z",
-      "actors": []
-    },
-    {
-      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-      "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-80325 Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability CVE-2026-80326 Ping Identity PingIDM Improper Preservation of Permissions…",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-      "source": "CISA Advisories",
-      "published": "2026-12-04T12:00:00Z",
-      "actors": []
-    },
-    {
-      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
-      "summary": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions. The company says it will stop sending prompts like these. It described the responses on…",
-      "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
-      "source": "The Hacker News",
-      "published": "2026-12-04T11:36:14Z",
-      "actors": []
-    },
-    {
-      "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
-      "summary": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code was supposed to slow it down. The opposite happened. Researchers…",
-      "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
-      "source": "The Hacker News",
-      "published": "2026-12-04T11:01:47Z",
-      "actors": []
-    },
-    {
-      "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
-      "summary": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday. The technique is one of nine vulnerabilities detailed in the report, five of which it lists as…",
-      "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
-      "source": "The Hacker News",
-      "published": "2026-12-04T07:26:58Z",
-      "actors": []
-    },
-    {
-      "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
-      "summary": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme. As part of the National Cyber Action Plan due to be announced later this…",
-      "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
-      "source": "The Hacker News",
-      "published": "2026-12-04T07:08:57Z",
-      "actors": []
-    },
-    {
-      "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active…",
-      "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
-      "source": "The Hacker News",
-      "published": "2026-12-04T04:19:14Z",
       "actors": []
     }
   ],
