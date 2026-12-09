@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T16:00:15Z",
+  "generated_at": "2026-12-09T01:47:08Z",
   "next_update_hint": "every 3 hours",
   "counts": {
     "osint_news": 150,
@@ -8,11 +8,179 @@
   },
   "osint_news": [
     {
+      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+      "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from vulnerable Exchange…",
+      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+      "source": "Krebs on Security",
+      "published": "2026-12-09T00:42:14Z",
+      "actors": []
+    },
+    {
+      "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+      "summary": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve cryptography (ECC). [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+      "source": "BleepingComputer",
+      "published": "2026-12-08T22:56:57Z",
+      "actors": []
+    },
+    {
+      "title": "Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes",
+      "summary": "December's release included patches for two zero-days under active exploitation and a critical .Net flaw dubbed \"NemesIIS.\"",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
+      "source": "Dark Reading",
+      "published": "2026-12-08T22:35:06Z",
+      "actors": []
+    },
+    {
+      "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+      "summary": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+      "source": "BleepingComputer",
+      "published": "2026-12-08T22:26:09Z",
+      "actors": []
+    },
+    {
+      "title": "Microsoft Patch Tuesday: December 2026, (Tue, Dec 8th)",
+      "summary": "Microsoft today published patches for 1,329 vulnerabilities. Two of these vulnerabilities are already being exploited, and two others have already been made public. 107 of the vulnerabilities are marked as critical. This continues the recent trend of large Patch Tuesday releases exceeding 1,000 vulnerabilities.",
+      "url": "https://isc.sans.edu/diary/rss/33588",
+      "source": "SANS Internet Storm Center",
+      "published": "2026-12-08T22:19:54Z",
+      "actors": []
+    },
+    {
+      "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
+      "summary": "AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations and delaying customer orders. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
+      "source": "BleepingComputer",
+      "published": "2026-12-08T21:55:55Z",
+      "actors": []
+    },
+    {
+      "title": "Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem",
+      "summary": "Researchers found more than 100 vulnerabilities in widely used MCP servers, which can give threat actors the ability to manipulate AI systems and infiltrate corporate networks.",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
+      "source": "Dark Reading",
+      "published": "2026-12-08T21:38:32Z",
+      "actors": []
+    },
+    {
+      "title": "UK unveils rules to ban children under 16 from social media starting in May",
+      "summary": "The newly submitted regulations are the result of months of work by the UK executive branch, which announced it was drawing up a proposal in June.",
+      "url": "https://therecord.media/uk-unveils-rules-to-ban-children-under-16-from-social-media",
+      "source": "The Record",
+      "published": "2026-12-08T21:30:00Z",
+      "actors": []
+    },
+    {
+      "title": "Massive GitHub Infostealer Campaign Faked Legitimacy for Months",
+      "summary": "A sprawling Mops Stealer campaign spent months building up fake GitHub activity before unleashing more than 3,500 malicious repositories in less than a day.",
+      "url": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
+      "source": "Dark Reading",
+      "published": "2026-12-08T21:19:05Z",
+      "actors": []
+    },
+    {
+      "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
+      "summary": "A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
+      "source": "BleepingComputer",
+      "published": "2026-12-08T20:55:48Z",
+      "actors": []
+    },
+    {
+      "title": "Microsoft releases Windows 10 KB5134642 extended security update",
+      "summary": "Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes. [...]",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
+      "source": "BleepingComputer",
+      "published": "2026-12-08T19:55:16Z",
+      "actors": []
+    },
+    {
+      "title": "Texas Workforce Commission down for days amid account hijack reports",
+      "summary": "The Texas Workforce Commission (TWC) has kept its unemployment benefits portal and other online systems offline for days, citing \"emergency maintenance.\" The outage followed reports from Texas residents that attackers hijacked their accounts overnight, changing email addresses, bank details and MFA settings. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
+      "source": "BleepingComputer",
+      "published": "2026-12-08T19:34:56Z",
+      "actors": []
+    },
+    {
+      "title": "Major cyber info-sharing law would get a brief reprieve under House spending bill",
+      "summary": "CISA 2015, which provides legal safeguards for industry to share threat data with other organizations and the federal government, is part of the House's stopgap spending bill.",
+      "url": "https://therecord.media/cisa-2015-info-sharing-renewal-house-cr",
+      "source": "The Record",
+      "published": "2026-12-08T19:23:00Z",
+      "actors": []
+    },
+    {
+      "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+      "summary": "Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attacks. [...]",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+      "source": "BleepingComputer",
+      "published": "2026-12-08T19:03:53Z",
+      "actors": []
+    },
+    {
+      "title": "New macOS malware hides remote access behind virtual display",
+      "summary": "A new Rust-based macOS info-stealing malware called LawfulRAT mimics system components to let its operators control infected computers and remotely manipulate installed browsers. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
+      "source": "BleepingComputer",
+      "published": "2026-12-08T18:55:03Z",
+      "actors": []
+    },
+    {
+      "title": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
+      "summary": "Microsoft has released the Patch Tuesday Windows 11 KB5135566 and KB5135564 cumulative updates for versions 26H2/25H2/24H2 and 26H1 to fix security vulnerabilities and bugs and add new features. [...]",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
+      "source": "BleepingComputer",
+      "published": "2026-12-08T18:41:02Z",
+      "actors": []
+    },
+    {
+      "title": "Ready, Set, Remediate! Lessons From the Outlook Outage & Beyond",
+      "summary": "Amid mounting outages and increased downtime, cybersecurity professionals weigh in on how security operations teams can keep pace with the velocity of this new normal.",
+      "url": "https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast",
+      "source": "Dark Reading",
+      "published": "2026-12-08T18:37:33Z",
+      "actors": []
+    },
+    {
+      "title": "Australian postal service hack impacts 5 million, exposes employee salary and investment data",
+      "summary": "Australia Post's current and former employees fared worse in a recent data breach than customers did — their stolen information included salary information and retirement fund names.",
+      "url": "https://therecord.media/australia-post-hacked-employee-customer-data-breached",
+      "source": "The Record",
+      "published": "2026-12-08T18:08:00Z",
+      "actors": []
+    },
+    {
+      "title": "Nestlé investigates cyberattack claimed by two hacking groups",
+      "summary": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+      "source": "BleepingComputer",
+      "published": "2026-12-08T16:41:24Z",
+      "actors": []
+    },
+    {
+      "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+      "summary": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain. The campaign \"tries to trick AI coding agents into pushing their codebases to a suspicious git server posing as a…",
+      "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+      "source": "The Hacker News",
+      "published": "2026-12-08T16:41:03Z",
+      "actors": []
+    },
+    {
       "title": "Farm equipment giant AGCO reports business and manufacturing disruption after cyberattack",
       "summary": "Georgia-based AGCO reported to the SEC that a cyberattack has shut down PTx — its flagship smart farming and autonomous system — since November.",
       "url": "https://therecord.media/agco-agriculture-company-ptx-hacked",
       "source": "The Record",
       "published": "2026-12-08T15:45:00Z",
+      "actors": []
+    },
+    {
+      "title": "Mirai's IoT/OT Threat Dominance Exposes Persistent Security Gaps",
+      "summary": "The decade-old botnet accounted for 92.9% of unique payloads against edge devices in a recent 12-month period, demonstrating fundamental weaknesses in the ecosystem.",
+      "url": "https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps",
+      "source": "Dark Reading",
+      "published": "2026-12-08T15:35:21Z",
       "actors": []
     },
     {
@@ -32,27 +200,91 @@
       "actors": []
     },
     {
-      "title": "South Africa port operator declares Force Majeure after cyberattack",
-      "summary": "Transnet Port Terminals (TPT) said in a statement that malicious software discovered on Friday prompted them to take the NAVIS terminal operating system offline.",
-      "url": "https://therecord.media/south-africa-port-operator-declares-force-majeure-cyberattack",
-      "source": "The Record",
-      "published": "2026-12-08T14:47:00Z",
+      "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+      "summary": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\" Although an investigation into the incident is ongoing, the company said it believes customer information or Cobalt Strike download packages were not…",
+      "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+      "source": "The Hacker News",
+      "published": "2026-12-08T13:31:48Z",
       "actors": []
     },
     {
-      "title": "NYC pension fund says vendor incident exposed member data",
-      "summary": "NYCERS, the largest municipal public employee retirement system in the U.S., confirmed claims made over the weekend by a ransomware gang.",
-      "url": "https://therecord.media/nyc-pension-fund-says-vendor-incident-exposed-data",
-      "source": "The Record",
-      "published": "2026-12-08T14:41:00Z",
+      "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+      "summary": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident. The company has told every customer to change root passwords, check SSH keys, rotate stored secrets and watch for suspicious activity as a…",
+      "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+      "source": "The Hacker News",
+      "published": "2026-12-08T12:50:20Z",
       "actors": []
     },
     {
-      "title": "Cyber insurance giant Munich Re goes offline worldwide after attacks",
-      "summary": "Munich Re said it detected and managed cyberattacks targeting “several group entities” last week, and that it took their systems offline as a precaution. It has initiated a \"controlled restart\" this week.",
-      "url": "https://therecord.media/munich-re-cyber-insurance-offline",
-      "source": "The Record",
-      "published": "2026-12-08T14:40:00Z",
+      "title": "Siemens Mendix OIDC Provider",
+      "summary": "View CSAF Summary Mendix OIDC Provider contains a token verification vulnerability that could allow an remote attack to hijack an Account. Siemens has released new versions for the affected products and recommends to update to the latest versions. The following versions of Siemens Mendix OIDC Provider are affected:…",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
+      "source": "CISA Advisories",
+      "published": "2026-12-08T12:00:00Z",
+      "actors": []
+    },
+    {
+      "title": "CISA Malcolm",
+      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to read and write data, bypass login requirements, inject fabricated indicators, leak exception detail, or execute scripts. The following versions of CISA Malcolm are affected: Malcolm <=v26.10.0 (CVE-2026-117672, CVE-2026-129519,…",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
+      "source": "CISA Advisories",
+      "published": "2026-12-08T12:00:00Z",
+      "actors": []
+    },
+    {
+      "title": "Hitachi Energy RTU500 series CMU",
+      "summary": "View CSAF Summary Hitachi Energy is aware of vulnerabilities that affect RTU500 product versions listed in this document. These vulnerabilities if exploited can have impact on confidentiality, integrity and availability of the product. Please refer to the Recommended Immediate Actions for information about the…",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
+      "source": "CISA Advisories",
+      "published": "2026-12-08T12:00:00Z",
+      "actors": []
+    },
+    {
+      "title": "Siemens Desigo CC, Siveillance Control",
+      "summary": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability is a heap-based out-of-bounds write that…",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
+      "source": "CISA Advisories",
+      "published": "2026-12-08T12:00:00Z",
+      "actors": []
+    },
+    {
+      "title": "CEFALY Connected",
+      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to either take control of the active connection or impersonate a legitimate device. The following versions of CEFALY Connected are affected: Connected vers:all/* (CVE-2026-3414) CVSS Vendor Equipment v3 8.1 CEFALY Connected 1…",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
+      "source": "CISA Advisories",
+      "published": "2026-12-08T12:00:00Z",
+      "actors": []
+    },
+    {
+      "title": "Siemens Industrial Edge Management Pro/Virtual",
+      "summary": "View CSAF Summary Siemens is currently assessing the impact of Java4Shell (CVE-2026-114938) on Industrial Edge. Please check your Industrial Edge Management (IEM) setup and the underlying hardware. For your system to be exposed to this vulnerability, all of the following conditions must be met: - An affected JVM.…",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
+      "source": "CISA Advisories",
+      "published": "2026-12-08T12:00:00Z",
+      "actors": []
+    },
+    {
+      "title": "Schneider Electric Oracle Java SE and OpenJDK",
+      "summary": "View CSAF Summary Schneider Electric is aware of a vulnerability (Java4Shell) affecting certain versions of the Java Runtime Environment, including Oracle Java SE and OpenJDK-based distributions. Java is a widely used software platform that enables applications to run across different operating systems and…",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
+      "source": "CISA Advisories",
+      "published": "2026-12-08T12:00:00Z",
+      "actors": []
+    },
+    {
+      "title": "Siemens Mendix Runtime",
+      "summary": "View CSAF Summary The products listed below contain a session management vulnerability that could allow a deactivated user to continue using an existing session to access and modify data within their previously granted permissions. Siemens has released new versions for several affected products and recommends to…",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09",
+      "source": "CISA Advisories",
+      "published": "2026-12-08T12:00:00Z",
+      "actors": []
+    },
+    {
+      "title": "Siemens Industrial Edge",
+      "summary": "View CSAF Summary Siemens is currently assessing the impact of NGINX2Root (CVE-2026-123007, CVE-2026-123633, CVE-2026-123634, CVE-2026-121810, CVE-2026-113425) on Industrial Edge. Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or not yet available. The following…",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
+      "source": "CISA Advisories",
+      "published": "2026-12-08T12:00:00Z",
       "actors": []
     },
     {
@@ -144,35 +376,11 @@
       "actors": []
     },
     {
-      "title": "AARP takes systems offline over AI-related security concerns",
-      "summary": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
-      "source": "BleepingComputer",
-      "published": "2026-12-08T01:25:53Z",
-      "actors": []
-    },
-    {
       "title": "CISA Adds Critical Azure API Flaw to KEV Catalog",
       "summary": "Microsoft already had issued a platform-side fix for the vulnerability in November, but key details remain unavailable.",
       "url": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
       "source": "Dark Reading",
       "published": "2026-12-07T22:53:21Z",
-      "actors": []
-    },
-    {
-      "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
-      "summary": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
-      "source": "BleepingComputer",
-      "published": "2026-12-07T22:32:02Z",
-      "actors": []
-    },
-    {
-      "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
-      "summary": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
-      "source": "BleepingComputer",
-      "published": "2026-12-07T22:15:18Z",
       "actors": []
     },
     {
@@ -192,27 +400,11 @@
       "actors": []
     },
     {
-      "title": "LG Energy Solution cyberattack disrupts global production",
-      "summary": "LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
-      "source": "BleepingComputer",
-      "published": "2026-12-07T20:30:40Z",
-      "actors": []
-    },
-    {
       "title": "One Does Not Simply Panic About Agentic AI, (Mon, Dec 7th)",
       "summary": "If you&#;x26;#;39;ve been reading any cybersecurity marketing lately, you will have been told that Agentic Offensive Frameworks (AOFs) are about to rewrite the threat landscape. Every vendor has a story about autonomous AI attackers and the dangers they pose, and every story ends with a product.",
       "url": "https://isc.sans.edu/diary/rss/33582",
       "source": "SANS Internet Storm Center",
       "published": "2026-12-07T20:05:35Z",
-      "actors": []
-    },
-    {
-      "title": "HashiCorp GitHub breach exposes keys used to publish software",
-      "summary": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
-      "source": "BleepingComputer",
-      "published": "2026-12-07T18:25:28Z",
       "actors": []
     },
     {
@@ -248,22 +440,6 @@
       "actors": []
     },
     {
-      "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
-      "summary": "Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware. Flare examines the cybercrime ecosystem surrounding the game's launch and how compromised gaming PCs can expose corporate credentials and sessions. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
-      "source": "BleepingComputer",
-      "published": "2026-12-07T15:00:10Z",
-      "actors": []
-    },
-    {
-      "title": "DoorDash hack allegedly exposed 274 million email addresses",
-      "summary": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
-      "source": "BleepingComputer",
-      "published": "2026-12-07T14:51:42Z",
-      "actors": []
-    },
-    {
       "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
       "summary": "Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change tactics mid-intrusion, move low and slow, or distribute activity across alerts that nobody has time…",
       "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
@@ -277,14 +453,6 @@
       "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
       "source": "The Hacker News",
       "published": "2026-12-07T12:56:26Z",
-      "actors": []
-    },
-    {
-      "title": "TeamViewer urges customers to patch max severity RCE chain",
-      "summary": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
-      "source": "BleepingComputer",
-      "published": "2026-12-07T12:21:42Z",
       "actors": []
     },
     {
@@ -304,22 +472,6 @@
       "actors": []
     },
     {
-      "title": "NRG Energy discloses data breach exposing customer information",
-      "summary": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
-      "source": "BleepingComputer",
-      "published": "2026-12-07T11:18:27Z",
-      "actors": []
-    },
-    {
-      "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
-      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "published": "2026-12-07T09:34:17Z",
-      "actors": []
-    },
-    {
       "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
       "summary": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, China, and Sri Lanka. Targets of the…",
       "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
@@ -333,158 +485,6 @@
       "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
       "source": "The Hacker News",
       "published": "2026-12-07T06:16:21Z",
-      "actors": []
-    },
-    {
-      "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
-      "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper authentication. At a high…",
-      "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
-      "source": "The Hacker News",
-      "published": "2026-12-07T05:42:14Z",
-      "actors": []
-    },
-    {
-      "title": "ISC Stormcast For Monday, December 7th, 2026 https://isc.sans.edu/podcastdetail/10206, (Mon, Dec 7th)",
-      "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-      "url": "https://isc.sans.edu/diary/rss/33580",
-      "source": "SANS Internet Storm Center",
-      "published": "2026-12-07T02:15:11Z",
-      "actors": []
-    },
-    {
-      "title": "Wireshark 5.0.0 Released, (Sun, Dec 6th)",
-      "summary": "A new major Wireshark version was released: version 5 .",
-      "url": "https://isc.sans.edu/diary/rss/33578",
-      "source": "SANS Internet Storm Center",
-      "published": "2026-12-06T21:21:01Z",
-      "actors": []
-    },
-    {
-      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
-      "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on. \"The weaknesses are in the…",
-      "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-      "source": "The Hacker News",
-      "published": "2026-12-05T18:12:30Z",
-      "actors": []
-    },
-    {
-      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
-      "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools automate intrusion steps…",
-      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-      "source": "The Hacker News",
-      "published": "2026-12-05T17:28:53Z",
-      "actors": []
-    },
-    {
-      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-      "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page…",
-      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-      "source": "The Hacker News",
-      "published": "2026-12-05T11:17:01Z",
-      "actors": []
-    },
-    {
-      "title": "The State of Cybersecurity in the Age of AI",
-      "summary": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to exploit…",
-      "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
-      "source": "The Hacker News",
-      "published": "2026-12-05T11:16:48Z",
-      "actors": []
-    },
-    {
-      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
-      "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below - CVE-2026-58072 (CVSS score: 9.0) - A…",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
-      "source": "The Hacker News",
-      "published": "2026-12-05T11:04:59Z",
-      "actors": []
-    },
-    {
-      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
-      "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno. The spyware, dubbed UltraMob, was available on the app marketplace…",
-      "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-      "source": "The Hacker News",
-      "published": "2026-12-05T05:55:22Z",
-      "actors": []
-    },
-    {
-      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch…",
-      "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-      "source": "The Hacker News",
-      "published": "2026-12-05T05:51:09Z",
-      "actors": []
-    },
-    {
-      "title": "Millions of PLCs at Risk From 40 New CODESYS Bugs",
-      "summary": "Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical machinery to attacks, and patching isn't a simple solution.",
-      "url": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
-      "source": "Dark Reading",
-      "published": "2026-12-04T20:39:25Z",
-      "actors": []
-    },
-    {
-      "title": "How Frontier Models Change Everything & Nothing About Cybersecurity",
-      "summary": "Exploring the paradoxes of how artificial intelligence advancement will change the face of cybersecurity. Amid all the changes, the fundamentals still stay the same.",
-      "url": "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity",
-      "source": "Dark Reading",
-      "published": "2026-12-04T18:59:17Z",
-      "actors": []
-    },
-    {
-      "title": "A Security Skeptic's Guide to Frontier Model Speculation",
-      "summary": "A balanced look at some of the biggest cyber claims about the latest artificial intelligence models: More issues will surface, but don't panic.",
-      "url": "https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation",
-      "source": "Dark Reading",
-      "published": "2026-12-04T18:15:04Z",
-      "actors": []
-    },
-    {
-      "title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
-      "summary": "About two weeks ago, the \"Java4Shell\" vulnerability was announced and patched (CVE-2026-114938). This memory corruption vulnerability in Java&#;x26;#;39;s BASE64 decoder can be exploited by passing specially crafted BASE64 strings to a Java application. Web applications do, of course, love to use BASE64, and are often…",
-      "url": "https://isc.sans.edu/diary/rss/33576",
-      "source": "SANS Internet Storm Center",
-      "published": "2026-12-04T17:26:31Z",
-      "actors": []
-    },
-    {
-      "title": "November's Outages Are a Resilience Wake-up Call",
-      "summary": "From the FAA to Microsoft, a month of major outages traces back to authorized changes gone wrong, exposing how fragile networks remain against their own upgrades.",
-      "url": "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
-      "source": "Dark Reading",
-      "published": "2026-12-04T16:25:19Z",
-      "actors": []
-    },
-    {
-      "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
-      "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind, supports more than 50 commands, according to a detailed technical report published…",
-      "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
-      "source": "The Hacker News",
-      "published": "2026-12-04T16:16:11Z",
-      "actors": []
-    },
-    {
-      "title": "Who's Responsible for the AI Agents Running in Your Network?",
-      "summary": "If no one can explain who authorized an agent, what it can change, how to stop it, and who owns the consequences, it's not ready to deploy.",
-      "url": "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network",
-      "source": "Dark Reading",
-      "published": "2026-12-04T15:00:00Z",
-      "actors": []
-    },
-    {
-      "title": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
-      "summary": "US government agencies and tech companies urge organizations to accelerate adoption of post-quantum cryptography (PQC) as frontier models reveal new weaknesses in current standards.",
-      "url": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
-      "source": "Dark Reading",
-      "published": "2026-12-04T14:14:58Z",
-      "actors": []
-    },
-    {
-      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
-      "summary": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed. Operation ShadowCloud is the moniker assigned to a cyber attack…",
-      "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
-      "source": "The Hacker News",
-      "published": "2026-12-04T12:02:04Z",
       "actors": []
     }
   ],
