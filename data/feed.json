@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T18:54:58Z",
+  "generated_at": "2026-12-13T07:53:11Z",
   "next_update_hint": "every 3 hours",
   "counts": {
     "osint_news": 150,
@@ -7,6 +7,14 @@
     "attack_surface": 60
   },
   "osint_news": [
+    {
+      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+      "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly…",
+      "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+      "source": "The Hacker News",
+      "published": "2026-12-13T06:14:43Z",
+      "actors": []
+    },
     {
       "title": "EVE Online data breach exposes players' real-world identities",
       "summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
@@ -477,14 +485,6 @@
       "title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
       "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to cause a denial-of-service condition. The following versions of Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition are affected: AWS Injector (Kinesis / DynamoDB) >=4.0.17|<=4.0.36,…",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
-      "source": "CISA Advisories",
-      "published": "2026-12-10T12:00:00Z",
-      "actors": []
-    },
-    {
-      "title": "Dynon SkyView HDX EFIS",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute unauthorized commands, which would impact the confidentiality, integrity, and availability of the product. The following versions of Dynon SkyView HDX EFIS are affected: SkyView HDX SV-HDX1100 <=16.7.2.12073…",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03",
       "source": "CISA Advisories",
       "published": "2026-12-10T12:00:00Z",
       "actors": []
