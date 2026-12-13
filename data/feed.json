@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T07:53:11Z",
+  "generated_at": "2026-12-13T23:26:51Z",
   "next_update_hint": "every 3 hours",
   "counts": {
     "osint_news": 150,
@@ -7,6 +7,22 @@
     "attack_surface": 60
   },
   "osint_news": [
+    {
+      "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+      "summary": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+      "source": "BleepingComputer",
+      "published": "2026-12-13T15:26:13Z",
+      "actors": []
+    },
+    {
+      "title": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
+      "summary": "ARTEX illustrates the emergence of AI-orchestrated intrusion activity, in which reconnaissance, exploitation, and follow-on decisions can be coordinated with limited human intervention. The central defensive question is how to observe and disrupt these adaptive sequences before they reach production systems.",
+      "url": "https://isc.sans.edu/diary/rss/33618",
+      "source": "SANS Internet Storm Center",
+      "published": "2026-12-13T15:02:32Z",
+      "actors": []
+    },
     {
       "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
       "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly…",
@@ -147,7 +163,7 @@
     },
     {
       "title": "GitHub Tightens Security For Development Workflows, But Threats Persist",
-      "summary": "Last week, GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, say experts.",
+      "summary": "GitHub closes one oft-exploited loophole in the workflow for public software repositories, but many still remain, experts say.",
       "url": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
       "source": "Dark Reading",
       "published": "2026-12-11T18:24:17Z",
@@ -362,14 +378,6 @@
       "actors": []
     },
     {
-      "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
-      "summary": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
-      "source": "BleepingComputer",
-      "published": "2026-12-10T23:15:51Z",
-      "actors": []
-    },
-    {
       "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
       "summary": "The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting real AWS vulnerabilities, showing how games can buy defenders time to respond.",
       "url": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
@@ -477,14 +485,6 @@
       "title": "Sunhillo Sureline",
       "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could result in unauthenticated access, execution of arbitrary commands, and data exfiltration on the target device. The following versions of Sunhillo Sureline are affected: Sureline <9.1.5 (CVE-2026-105819, CVE-2026-112350, CVE-2026-112351,…",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
-      "source": "CISA Advisories",
-      "published": "2026-12-10T12:00:00Z",
-      "actors": []
-    },
-    {
-      "title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to cause a denial-of-service condition. The following versions of Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition are affected: AWS Injector (Kinesis / DynamoDB) >=4.0.17|<=4.0.36,…",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
       "source": "CISA Advisories",
       "published": "2026-12-10T12:00:00Z",
       "actors": []
