@@ -1,12 +1,226 @@
 {
-  "generated_at": "2026-12-14T10:56:51Z",
+  "generated_at": "2026-12-15T08:26:39Z",
   "next_update_hint": "every 3 hours",
   "counts": {
     "osint_news": 150,
-    "threat_actors": 2,
+    "threat_actors": 5,
     "attack_surface": 60
   },
   "osint_news": [
+    {
+      "title": "Barnes & Noble discloses data breach exposing customer info",
+      "summary": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+      "source": "BleepingComputer",
+      "published": "2026-12-15T07:29:12Z",
+      "actors": []
+    },
+    {
+      "title": "ISC Stormcast For Tuesday, December 15th, 2026 https://isc.sans.edu/podcastdetail/10218, (Tue, Dec 15th)",
+      "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+      "url": "https://isc.sans.edu/diary/rss/33624",
+      "source": "SANS Internet Storm Center",
+      "published": "2026-12-15T02:00:03Z",
+      "actors": []
+    },
+    {
+      "title": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
+      "summary": "The campaign, powered by the Artex penetration-testing framework, is one of several that have targeted the critical Microsoft vulnerability in recent days.",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks",
+      "source": "Dark Reading",
+      "published": "2026-12-14T22:32:08Z",
+      "actors": []
+    },
+    {
+      "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+      "summary": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+      "source": "BleepingComputer",
+      "published": "2026-12-14T21:56:54Z",
+      "actors": []
+    },
+    {
+      "title": "Official Windows Mailbird installer compromised to push malware",
+      "summary": "An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+      "source": "BleepingComputer",
+      "published": "2026-12-14T20:59:49Z",
+      "actors": []
+    },
+    {
+      "title": "StormBamboo Uses Nepali Disaster to Phish Tibetans",
+      "summary": "The China-linked group exploited the deadly Nepal-Tibet floods in spear-phishing emails, deploying a malware chain that delivers the Sliver C2 implant to Tibetan targets.",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans",
+      "source": "Dark Reading",
+      "published": "2026-12-14T20:49:59Z",
+      "actors": []
+    },
+    {
+      "title": "Kazu ransomware suspect arrested in Morocco after US, New Zealand take down infrastructure",
+      "summary": "An alleged key operator behind the Kazu ransomware gang was arrested in Morocco after several law enforcement agencies partnered to dismantle the group’s operation this weekend.",
+      "url": "https://therecord.media/ransomware-kazu-morocco-arrest",
+      "source": "The Record",
+      "published": "2026-12-14T20:00:00Z",
+      "actors": []
+    },
+    {
+      "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+      "summary": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+      "source": "BleepingComputer",
+      "published": "2026-12-14T19:32:22Z",
+      "actors": []
+    },
+    {
+      "title": "International law enforcement maneuver takes down Akira ransomware gang",
+      "summary": "A three-year operation by multiple countries disrupted the Akira ransomware gang, one of the most effective cybercrime groups since emerging in 2023.",
+      "url": "https://therecord.media/akira-ransomware-takedown",
+      "source": "The Record",
+      "published": "2026-12-14T17:09:00Z",
+      "actors": [
+        "Akira"
+      ]
+    },
+    {
+      "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+      "summary": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in a months-long malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' inboxes. The campaign, which started in October 2026, has been codenamed…",
+      "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
+      "source": "The Hacker News",
+      "published": "2026-12-14T17:01:55Z",
+      "actors": []
+    },
+    {
+      "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+      "summary": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds. The effort, carried out on December 9, 2026, also led to the arrest…",
+      "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+      "source": "The Hacker News",
+      "published": "2026-12-14T16:52:05Z",
+      "actors": [
+        "Akira"
+      ]
+    },
+    {
+      "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+      "summary": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than €3 million in cryptocurrency and fiat currency. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+      "source": "BleepingComputer",
+      "published": "2026-12-14T16:36:17Z",
+      "actors": [
+        "Akira"
+      ]
+    },
+    {
+      "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+      "summary": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin’s own notice board to spread malicious code. A cloud service asked an AI assistant to send over private data from a user’s computer. Some hardware wallets had been tampered with…",
+      "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
+      "source": "The Hacker News",
+      "published": "2026-12-14T15:37:39Z",
+      "actors": []
+    },
+    {
+      "title": "Shai-Hulud Returns, This Time Targeting AI Agents",
+      "summary": "A variant of the supply chain worm has surfaced that targets AI coding agent configuration files, with more than 400 repositories across 50 GitHub accounts affected so far.",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents",
+      "source": "Dark Reading",
+      "published": "2026-12-14T15:33:19Z",
+      "actors": []
+    },
+    {
+      "title": "Backup is now a security control: Building the 2027 MSP stack",
+      "summary": "Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security control and how integrating prevention, detection, and recovery can improve client resilience in 2027. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
+      "source": "BleepingComputer",
+      "published": "2026-12-14T15:01:11Z",
+      "actors": []
+    },
+    {
+      "title": "Moscow film school suspends instructor after hackers expose sexual harassment allegations",
+      "summary": "The incident unfolded on Saturday evening when unidentified hackers replaced the university’s homepage with a list of demands, accusing the instructor of using his position to pursue sexual relationships with first-year female students, pressuring them to send intimate photographs and sending them explicit images of…",
+      "url": "https://therecord.media/moscow-film-school-suspens-instructor-hack-sexual-harassment",
+      "source": "The Record",
+      "published": "2026-12-14T14:45:00Z",
+      "actors": []
+    },
+    {
+      "title": "EU sanctions Iranian cyber unit over fridge sabotage attacks in France",
+      "summary": "The European Union sanctioned a military cyber unit of Iran’s Islamic Revolutionary Guard Corps and three of its officers over attacks that disrupted refrigeration systems at about 700 French supermarkets.",
+      "url": "https://therecord.media/iran-cyberattacks-france-eu",
+      "source": "The Record",
+      "published": "2026-12-14T14:30:00Z",
+      "actors": []
+    },
+    {
+      "title": "Social Security Administration cuts links to state systems",
+      "summary": "The SSA said it was “temporarily suspending connections with state unemployment insurance systems to ensure that no cyber incident can penetrate beyond its origination.”",
+      "url": "https://therecord.media/social-security-cuts-links-to-state-systems-unemployment",
+      "source": "The Record",
+      "published": "2026-12-14T14:24:00Z",
+      "actors": []
+    },
+    {
+      "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+      "summary": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+      "source": "BleepingComputer",
+      "published": "2026-12-14T14:04:56Z",
+      "actors": []
+    },
+    {
+      "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+      "summary": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative newsroom Lighthouse Reports reported today. The company confirms it worked with Intellexa and says it…",
+      "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+      "source": "The Hacker News",
+      "published": "2026-12-14T13:16:33Z",
+      "actors": []
+    },
+    {
+      "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+      "summary": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. \"Zotero-mcp-server\" is a Python package that allows AI assistants to directly interact with Zotero, a reference…",
+      "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+      "source": "The Hacker News",
+      "published": "2026-12-14T13:16:08Z",
+      "actors": []
+    },
+    {
+      "title": "Microsoft: Windows Server 2016 reaches end of support next month",
+      "summary": "Microsoft has reminded admins that Windows Server 2016 will stop receiving security updates next month, when it reaches end of support. [...]",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
+      "source": "BleepingComputer",
+      "published": "2026-12-14T12:53:26Z",
+      "actors": []
+    },
+    {
+      "title": "G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities",
+      "summary": "This joint statement from the Cybersecurity and Infrastructure Security Agency (CISA) and Group of Seven (G7) Cybersecurity Working Group partners recognizes the important role small and medium enterprises (SMEs) play in national economies, employment, and global supply chains. Cyber incidents affecting SMEs can…",
+      "url": "https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises",
+      "source": "CISA Advisories",
+      "published": "2026-12-14T12:00:00Z",
+      "actors": []
+    },
+    {
+      "title": "Microsoft says December security updates may fail on some PCs",
+      "summary": "Microsoft is investigating December 2026 security update installation failures affecting systems after installing updates released since October. [...]",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
+      "source": "BleepingComputer",
+      "published": "2026-12-14T11:46:23Z",
+      "actors": []
+    },
+    {
+      "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
+      "summary": "CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are used. CI/CD workflows with production access should be governed like any other privileged identity. A typical deployment job might retrieve a cloud credential, publish a…",
+      "url": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
+      "source": "The Hacker News",
+      "published": "2026-12-14T11:40:03Z",
+      "actors": []
+    },
+    {
+      "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
+      "summary": "Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend. The malware gave a potential attacker a way into an affected computer, and the company cannot confirm whether anyone used it.…",
+      "url": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+      "source": "The Hacker News",
+      "published": "2026-12-14T10:59:08Z",
+      "actors": []
+    },
     {
       "title": "Deloitte discloses data breach affecting employee payroll info",
       "summary": "Accounting and consulting giant Deloitte is notifying employees that attackers accessed their payroll records and personal information in September. [...]",
@@ -69,14 +283,6 @@
       "url": "https://isc.sans.edu/diary/rss/33620",
       "source": "SANS Internet Storm Center",
       "published": "2026-12-14T02:00:02Z",
-      "actors": []
-    },
-    {
-      "title": "UK blames Russia’s FSB for cyberattack on energy sector, sanctions spy unit",
-      "summary": "Britain on Monday accused the signals intelligence arm of Russia’s Federal Security Service (FSB) of carrying out a cyberattack on its energy sector in June and imposed sanctions on the unit it blamed for the operation.",
-      "url": "https://therecord.media/uk-blames-fsb-for-energy-cyberattack",
-      "source": "The Record",
-      "published": "2026-12-14T00:00:00Z",
       "actors": []
     },
     {
@@ -162,51 +368,11 @@
       ]
     },
     {
-      "title": "CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says",
-      "summary": "The report focuses on the agency’s Continuous Diagnostics and Mitigation (CDM) program, which provides “continuous monitoring, diagnostic and mitigation tools to strengthen the security posture” of covered federal agencies’ systems and computer networks.",
-      "url": "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies",
-      "source": "The Record",
-      "published": "2026-12-11T21:22:00Z",
-      "actors": []
-    },
-    {
       "title": "International Police Take Down Chaos Ransomware, Arrest 4",
-      "summary": "It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend a handful of members.",
+      "summary": "It's the second takedown of the group in two years. This time, authorities seized less money but managed to apprehend a handful of members.",
       "url": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
       "source": "Dark Reading",
       "published": "2026-12-11T21:13:30Z",
-      "actors": []
-    },
-    {
-      "title": "Cyberattack on investment giant Principal bars millions from accessing retirement accounts",
-      "summary": "After pulling its customer-facing systems offline on December 3, Principal has spent more than a week trying to restore them.",
-      "url": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers",
-      "source": "The Record",
-      "published": "2026-12-11T21:02:00Z",
-      "actors": []
-    },
-    {
-      "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
-      "summary": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
-      "source": "BleepingComputer",
-      "published": "2026-12-11T20:16:48Z",
-      "actors": []
-    },
-    {
-      "title": "Think tank rejects idea of Cyber Force, saying it would ‘create new seams’",
-      "summary": "The National Academies of Sciences, Engineering, and Medicine (NASEM) said it \"recommends adopting workforce and acquisition reforms but recommends against starting a new cyber service.\"",
-      "url": "https://therecord.media/nasem-report-rejects-idea-cyber-force",
-      "source": "The Record",
-      "published": "2026-12-11T19:44:00Z",
-      "actors": []
-    },
-    {
-      "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
-      "summary": "Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices. [...]",
-      "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
-      "source": "BleepingComputer",
-      "published": "2026-12-11T19:28:28Z",
       "actors": []
     },
     {
@@ -218,14 +384,6 @@
       "actors": []
     },
     {
-      "title": "US Labor Department coordinating with states after cyberattacks on unemployment systems",
-      "summary": "The Department of Labor told Recorded Future News that it is coordinating with multiple state agencies to address the outages, which were first reported on Thursday.",
-      "url": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
-      "source": "The Record",
-      "published": "2026-12-11T18:55:00Z",
-      "actors": []
-    },
-    {
       "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
       "summary": "The critical flaw impacting Microsoft Internet Information Services (IIS) has been exploited in several thousand attacks so far, and patching may not be enough to fully mitigate the threat.",
       "url": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
@@ -234,43 +392,11 @@
       "actors": []
     },
     {
-      "title": "GitHub Tightens Security For Development Workflows, But Threats Persist",
-      "summary": "GitHub closes one oft-exploited loophole in the workflow for public software repositories, but many still remain, experts say.",
+      "title": "GitHub Tightens Security for Development Workflows, but Threats Persist",
+      "summary": "GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, experts say.",
       "url": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
       "source": "Dark Reading",
       "published": "2026-12-11T18:24:17Z",
-      "actors": []
-    },
-    {
-      "title": "Czech government shuts down IT systems to contain cyberattack",
-      "summary": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\" [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
-      "source": "BleepingComputer",
-      "published": "2026-12-11T18:20:25Z",
-      "actors": []
-    },
-    {
-      "title": "Unpatched critical orjson Python library flaws allow code execution",
-      "summary": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
-      "source": "BleepingComputer",
-      "published": "2026-12-11T17:48:35Z",
-      "actors": []
-    },
-    {
-      "title": "FL Studio tells users 'please update' to fix code execution flaw",
-      "summary": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a user's computer. The company says it had never seen a malicious project file until late 2026. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
-      "source": "BleepingComputer",
-      "published": "2026-12-11T17:30:58Z",
-      "actors": []
-    },
-    {
-      "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
-      "summary": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025 BlackSuit takedown. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
-      "source": "BleepingComputer",
-      "published": "2026-12-11T17:09:20Z",
       "actors": []
     },
     {
@@ -279,14 +405,6 @@
       "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
       "source": "The Hacker News",
       "published": "2026-12-11T16:41:37Z",
-      "actors": []
-    },
-    {
-      "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
-      "summary": "Enterprises invest heavily in securing endpoints, cloud infrastructure, and identity systems, yet mobile networks remain a significant security blind spot. Learn why businesses need to treat mobile connectivity as critical infrastructure and how to defend against threats at the carrier level. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
-      "source": "BleepingComputer",
-      "published": "2026-12-11T15:01:11Z",
       "actors": []
     },
     {
@@ -346,22 +464,6 @@
       "actors": []
     },
     {
-      "title": "GitHub says hackers breached 4,300 internal repos in May incident",
-      "summary": "In an update published Thursday, GitHub said that attackers breached approximately 4,300 internal repositories in a May 2026 incident. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
-      "source": "BleepingComputer",
-      "published": "2026-12-11T10:58:58Z",
-      "actors": []
-    },
-    {
-      "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
-      "summary": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
-      "source": "BleepingComputer",
-      "published": "2026-12-11T09:34:17Z",
-      "actors": []
-    },
-    {
       "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
       "summary": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. That's according to new findings from Google Threat Intelligence Group (GTIG) and Mandiant, which…",
       "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
@@ -392,105 +494,42 @@
       "source": "The Hacker News",
       "published": "2026-12-11T07:06:30Z",
       "actors": []
-    },
-    {
-      "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
-      "summary": "Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week. The kit, which the company calls WalletLink, runs inside the browser on a victim's Windows computer and changes the recipient, and…",
-      "url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
-      "source": "The Hacker News",
-      "published": "2026-12-11T06:35:13Z",
-      "actors": []
-    },
-    {
-      "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
-      "summary": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path equivalence.…",
-      "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
-      "source": "The Hacker News",
-      "published": "2026-12-11T05:03:54Z",
-      "actors": []
-    },
-    {
-      "title": "ISC Stormcast For Friday, December 11th, 2026 https://isc.sans.edu/podcastdetail/10214, (Fri, Dec 11th)",
-      "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-      "url": "https://isc.sans.edu/diary/rss/33606",
-      "source": "SANS Internet Storm Center",
-      "published": "2026-12-11T02:00:03Z",
-      "actors": []
-    },
-    {
-      "title": "NemesiIIS Malware Upload, (Thu, Dec 10th)",
-      "summary": "Just saw this malware upload hit our honeypot. For the prior update, including links to the new Microsoft emergency patch, see Thursday&#;x26;#;39;s earlier diary .",
-      "url": "https://isc.sans.edu/diary/rss/33602",
-      "source": "SANS Internet Storm Center",
-      "published": "2026-12-11T00:04:25Z",
-      "actors": []
-    },
-    {
-      "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
-      "summary": "The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting real AWS vulnerabilities, showing how games can buy defenders time to respond.",
-      "url": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
-      "source": "Dark Reading",
-      "published": "2026-12-10T21:43:49Z",
-      "actors": []
-    },
-    {
-      "title": "Who Knew DNA Could Secure Data Storage?",
-      "summary": "New futuristic technology can replace hard drives and tapes with blocks of DNA to cope with artificial intelligence-driven data growth and heightened security concerns.",
-      "url": "https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage",
-      "source": "Dark Reading",
-      "published": "2026-12-10T20:38:29Z",
-      "actors": []
-    },
-    {
-      "title": "NemesIIS Update: What are our honeypots seeing so far (CVE-2026-142748), (Thu, Dec 10th)",
-      "summary": "UPDATE: Microsoft just released a new, out-of-band patch for IIS. This patch *sounds* more like an update to IIS2BLEED than a variation of NemesIIS. BUT... Microsoft states that this issue is already exploited. This is a new vulnerability with new CVE number CVE-2026-105519.",
-      "url": "https://isc.sans.edu/diary/rss/33600",
-      "source": "SANS Internet Storm Center",
-      "published": "2026-12-10T20:25:34Z",
-      "actors": []
-    },
-    {
-      "title": "Sharing Isn't Caring: Break One System, Chill a Whole Industry",
-      "summary": "Entire industries are increasingly relying on the same operational technology and software supply chains, which is driving up the economic impact of cyberattacks, experts warn.",
-      "url": "https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk",
-      "source": "Dark Reading",
-      "published": "2026-12-10T19:38:50Z",
-      "actors": []
-    },
-    {
-      "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
-      "summary": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface. \"An improper authentication [CWE-287]…",
-      "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
-      "source": "The Hacker News",
-      "published": "2026-12-10T18:44:25Z",
-      "actors": []
-    },
-    {
-      "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
-      "summary": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been described as an improper signature validation flaw. \"An improper validation vulnerability in the SAML…",
-      "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
-      "source": "The Hacker News",
-      "published": "2026-12-10T18:18:28Z",
-      "actors": []
-    },
-    {
-      "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
-      "summary": "How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a tool meant to stop malware can end up helping the wrong people. There’s also a strange gap between what attackers are already doing with AI…",
-      "url": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
-      "source": "The Hacker News",
-      "published": "2026-12-10T18:07:02Z",
-      "actors": []
-    },
-    {
-      "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
-      "summary": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. The attacks work when an application serializes or parses data that an attacker can influence, and…",
-      "url": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
-      "source": "The Hacker News",
-      "published": "2026-12-10T17:43:18Z",
-      "actors": []
     }
   ],
   "threat_actors": [
+    {
+      "title": "International law enforcement maneuver takes down Akira ransomware gang",
+      "summary": "A three-year operation by multiple countries disrupted the Akira ransomware gang, one of the most effective cybercrime groups since emerging in 2023.",
+      "url": "https://therecord.media/akira-ransomware-takedown",
+      "source": "The Record",
+      "published": "2026-12-14T17:09:00Z",
+      "actors": [
+        "Akira"
+      ],
+      "kind": "news"
+    },
+    {
+      "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+      "summary": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds. The effort, carried out on December 9, 2026, also led to the arrest…",
+      "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+      "source": "The Hacker News",
+      "published": "2026-12-14T16:52:05Z",
+      "actors": [
+        "Akira"
+      ],
+      "kind": "news"
+    },
+    {
+      "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+      "summary": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than €3 million in cryptocurrency and fiat currency. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+      "source": "BleepingComputer",
+      "published": "2026-12-14T16:36:17Z",
+      "actors": [
+        "Akira"
+      ],
+      "kind": "news"
+    },
     {
       "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
       "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the operators, the backdoor's behavior is set after…",
