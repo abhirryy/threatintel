@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T22:35:08Z",
+  "generated_at": "2026-12-17T02:47:15Z",
   "next_update_hint": "every 3 hours",
   "counts": {
     "osint_news": 150,
@@ -8,11 +8,27 @@
   },
   "osint_news": [
     {
+      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+      "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+      "source": "BleepingComputer",
+      "published": "2026-12-17T01:34:34Z",
+      "actors": []
+    },
+    {
       "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
       "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
       "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
       "source": "BleepingComputer",
       "published": "2026-12-16T22:32:21Z",
+      "actors": []
+    },
+    {
+      "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
+      "summary": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections.",
+      "url": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
+      "source": "Dark Reading",
+      "published": "2026-12-16T22:23:17Z",
       "actors": []
     },
     {
@@ -360,14 +376,6 @@
       "actors": []
     },
     {
-      "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-      "summary": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
-      "source": "BleepingComputer",
-      "published": "2026-12-15T20:53:52Z",
-      "actors": []
-    },
-    {
       "title": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers",
       "summary": "AutoHunt NemesIIS could speed up attacks on the critical Microsoft .NET flaw that is already under widespread exploitation.",
       "url": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers",
@@ -475,14 +483,6 @@
       "title": "Siemens SIMATIC S7 PLCs Web Server",
       "summary": "View CSAF Summary SIMATIC S7-1500 devices contain multiple vulnerabilities in the integrated web server that could allow remote attackers to retain unauthorized access through active sessions or perform unintended PLC variable writes through cross-site request forgery. Successful exploitation could compromise the…",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
-      "source": "CISA Advisories",
-      "published": "2026-12-15T12:00:00Z",
-      "actors": []
-    },
-    {
-      "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
-      "summary": "View CSAF Summary Schneider Electric is aware of a critical vulnerability CVE-2026-127148, part of the PLC2Shell research project, affecting the CODESYS Control runtime and affecting multiple Schneider Electric products. Failure to apply mitigations provided below may risk unauthenticated remote code execution which…",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
       "source": "CISA Advisories",
       "published": "2026-12-15T12:00:00Z",
       "actors": []
