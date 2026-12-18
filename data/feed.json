@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T23:31:26Z",
+  "generated_at": "2026-12-18T02:40:28Z",
   "next_update_hint": "every 3 hours",
   "counts": {
     "osint_news": 150,
@@ -7,6 +7,14 @@
     "attack_surface": 60
   },
   "osint_news": [
+    {
+      "title": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
+      "summary": "If you have spent any time on the front lines of incident response or security operations, you already know how this routine plays out. A major vulnerability hits the news, and before you can get your morning coffee, your inbox and/or chat channels (or worse yet, your manager&#;x26;#;39;s) are flooded with variations…",
+      "url": "https://isc.sans.edu/diary/rss/33636",
+      "source": "SANS Internet Storm Center",
+      "published": "2026-12-18T01:04:20Z",
+      "actors": []
+    },
     {
       "title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
       "summary": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
@@ -477,14 +485,6 @@
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
       "source": "Dark Reading",
       "published": "2026-12-16T15:48:55Z",
-      "actors": []
-    },
-    {
-      "title": "Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)",
-      "summary": "I'm back on handler duty today for a reason. Dr. Johannes Ullrich, Dean of Research at SANS.edu, retires on December 31. Ed Skoudis invited us former handlers back for a day this month to say thank you, and I said yes before I finished reading the email.",
-      "url": "https://isc.sans.edu/diary/rss/33632",
-      "source": "SANS Internet Storm Center",
-      "published": "2026-12-16T15:38:20Z",
       "actors": []
     }
   ],
