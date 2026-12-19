@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T02:36:11Z",
+  "generated_at": "2026-12-19T08:33:40Z",
   "next_update_hint": "every 3 hours",
   "counts": {
     "osint_news": 150,
@@ -7,6 +7,30 @@
     "attack_surface": 60
   },
   "osint_news": [
+    {
+      "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+      "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off. A kernel fix has been…",
+      "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+      "source": "The Hacker News",
+      "published": "2026-12-19T07:23:54Z",
+      "actors": []
+    },
+    {
+      "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+      "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your experience and show you better content, including more relevant ads and shopping…",
+      "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+      "source": "The Hacker News",
+      "published": "2026-12-19T06:57:04Z",
+      "actors": []
+    },
+    {
+      "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation. The pair of…",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+      "source": "The Hacker News",
+      "published": "2026-12-19T06:49:06Z",
+      "actors": []
+    },
     {
       "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
       "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
@@ -249,7 +273,7 @@
     },
     {
       "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
-      "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. The vulnerabilities are listed below - CVE-2026-149556 (CVSS…",
+      "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. Four of the 13 vulnerabilities can lead to code execution on the…",
       "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
       "source": "The Hacker News",
       "published": "2026-12-18T05:18:19Z",
@@ -459,30 +483,6 @@
       "title": "Tozed Kangwei ZLT X300 5G CPE Router",
       "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to inject arbitrary commands, which would result in code execution. The following versions of Tozed Kangwei ZLT X300 5G CPE Router are affected: ZLT X300 / X300A 5G CPE Router <=V7.0.0.0 (CVE-2026-147761) CVSS Vendor Equipment v3…",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
-      "source": "CISA Advisories",
-      "published": "2026-12-17T12:00:00Z",
-      "actors": []
-    },
-    {
-      "title": "Tycon Systems TPDIN-SC48-20",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to operate relays and port power without authorization, disclose stored credentials, cause a denial-of-service condition, and execute arbitrary code. The following versions of Tycon Systems TPDIN-SC48-20 are affected:…",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
-      "source": "CISA Advisories",
-      "published": "2026-12-17T12:00:00Z",
-      "actors": []
-    },
-    {
-      "title": "OFFIS DCMTK",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to trigger a memory leak or cause a denial-of-service condition. The following versions of OFFIS DCMTK are affected: Toolkit <3.6.9, <3.7.1 (CVE-2026-125131, CVE-2026-44031, CVE-2026-125131, CVE-2026-44031) CVSS Vendor Equipment…",
-      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
-      "source": "CISA Advisories",
-      "published": "2026-12-17T12:00:00Z",
-      "actors": []
-    },
-    {
-      "title": "Netis Systems MW5360",
-      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems. The following versions of Netis Systems MW5360 are affected: MW5360 Router <=V1.0.1.7563 (CVE-2026-144285) CVSS…",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
       "source": "CISA Advisories",
       "published": "2026-12-17T12:00:00Z",
       "actors": []
