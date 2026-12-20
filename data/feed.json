@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T15:52:28Z",
+  "generated_at": "2026-12-20T19:44:03Z",
   "next_update_hint": "every 3 hours",
   "counts": {
     "osint_news": 150,
@@ -7,6 +7,22 @@
     "attack_surface": 60
   },
   "osint_news": [
+    {
+      "title": "Senate approves FISA renewal, sending it to Trump",
+      "summary": "Lawmakers voted 73-25 to reauthorize Section 702 of the Foreign Intelligence Surveillance Act in a final flurry of legislating before Democrats retake control of Congress next month.",
+      "url": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
+      "source": "The Record",
+      "published": "2026-12-20T16:43:00Z",
+      "actors": []
+    },
+    {
+      "title": "Cyber czar nominee in jeopardy as lawmakers adjourn for the year",
+      "summary": "Kirsten Davies, the nominee to be the new National Cyber Director, wasn’t taken up by Congress — and it’s unclear whether she will be before Democrats retake the majority in January.",
+      "url": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
+      "source": "The Record",
+      "published": "2026-12-20T16:22:00Z",
+      "actors": []
+    },
     {
       "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
       "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
@@ -88,6 +104,14 @@
       "actors": []
     },
     {
+      "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
+      "summary": "Recent warnings about cryptographic weaknesses have security leaders accelerating their post-quantum cryptography migration plans, but moving faster without breaking things is hard.",
+      "url": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
+      "source": "Dark Reading",
+      "published": "2026-12-18T20:11:56Z",
+      "actors": []
+    },
+    {
       "title": "Side-channel attack could leak 1Password vault data to any site",
       "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
       "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
@@ -160,14 +184,6 @@
       "actors": []
     },
     {
-      "title": "FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks",
-      "summary": "In an alert published on Thursday evening, the FBI said North Korean hacking group TraderTraitor has used CITA Lab to “lure targets into fraudulent employment interviews and ‘code review tests’ that surreptitiously installed malware on victims' computers” since July.",
-      "url": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front",
-      "source": "The Record",
-      "published": "2026-12-18T14:20:00Z",
-      "actors": []
-    },
-    {
       "title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
       "summary": "The G7 Working Group on Cybersecurity says attacks on small and midsize enterprises (SMEs) put supply chains and the great economy at risk.",
       "url": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
@@ -197,14 +213,6 @@
       "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
       "source": "The Hacker News",
       "published": "2026-12-18T11:37:38Z",
-      "actors": []
-    },
-    {
-      "title": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
-      "summary": "At least 22 brands operating in Britain have warned customers of cyber incidents in the past 10 days, with hackers potentially obtaining personal data from home addresses to medical prescriptions, often through breaches at shared technology suppliers.",
-      "url": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
-      "source": "The Record",
-      "published": "2026-12-18T11:26:00Z",
       "actors": []
     },
     {
@@ -475,14 +483,6 @@
       "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
       "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-133146 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability CVE-2026-151754 Barracuda Email Security Gateway OS Command Injection Vulnerability…",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-      "source": "CISA Advisories",
-      "published": "2026-12-17T12:00:00Z",
-      "actors": []
-    },
-    {
-      "title": "Tozed Kangwei ZLT X300 5G CPE Router",
-      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to inject arbitrary commands, which would result in code execution. The following versions of Tozed Kangwei ZLT X300 5G CPE Router are affected: ZLT X300 / X300A 5G CPE Router <=V7.0.0.0 (CVE-2026-147761) CVSS Vendor Equipment v3…",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
       "source": "CISA Advisories",
       "published": "2026-12-17T12:00:00Z",
       "actors": []
