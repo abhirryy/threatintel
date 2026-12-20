@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T10:43:06Z",
+  "generated_at": "2026-12-20T15:52:28Z",
   "next_update_hint": "every 3 hours",
   "counts": {
     "osint_news": 150,
@@ -7,6 +7,14 @@
     "attack_surface": 60
   },
   "osint_news": [
+    {
+      "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+      "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+      "source": "BleepingComputer",
+      "published": "2026-12-20T15:26:44Z",
+      "actors": []
+    },
     {
       "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
       "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
@@ -373,14 +381,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
       "source": "BleepingComputer",
       "published": "2026-12-17T17:32:37Z",
-      "actors": []
-    },
-    {
-      "title": "PHP fixes two critical RCE flaws in Apache mod_php",
-      "summary": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
-      "source": "BleepingComputer",
-      "published": "2026-12-17T16:38:25Z",
       "actors": []
     },
     {
