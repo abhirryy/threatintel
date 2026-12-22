@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T12:06:58Z",
+  "generated_at": "2026-12-22T19:14:46Z",
   "next_update_hint": "every 3 hours",
   "counts": {
     "osint_news": 150,
@@ -7,6 +7,118 @@
     "attack_surface": 60
   },
   "osint_news": [
+    {
+      "title": "German police investigate teen behind AI-built Prime Market drug platform",
+      "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
+      "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+      "source": "BleepingComputer",
+      "published": "2026-12-22T18:50:58Z",
+      "actors": []
+    },
+    {
+      "title": "FTC sues Roblox, alleging it failed to protect children from predators",
+      "summary": "At the heart of the complaint are the chat features central to Roblox’s gameplay, which allow users to interact with other players.",
+      "url": "https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children",
+      "source": "The Record",
+      "published": "2026-12-22T18:14:00Z",
+      "actors": []
+    },
+    {
+      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+      "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. The attacker got in late last week and moved through…",
+      "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+      "source": "The Hacker News",
+      "published": "2026-12-22T17:42:41Z",
+      "actors": []
+    },
+    {
+      "title": "UK Labour Party confirms member data ‘accessed’ in cyber incident",
+      "summary": "In an email to members seen by Recorded Future News, the party said some personal data belonging to Labour Party members and to supporters was compromised.",
+      "url": "https://therecord.media/uk-labor-party-data-breach",
+      "source": "The Record",
+      "published": "2026-12-22T17:39:00Z",
+      "actors": []
+    },
+    {
+      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+      "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The discovery, reported by ZeroBEC, comes after it identified a…",
+      "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+      "source": "The Hacker News",
+      "published": "2026-12-22T17:31:20Z",
+      "actors": []
+    },
+    {
+      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+      "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+      "source": "BleepingComputer",
+      "published": "2026-12-22T16:32:08Z",
+      "actors": []
+    },
+    {
+      "title": "UK PM tells ministers to move faster on cyber defense as AI risk accelerates",
+      "summary": "Prime Minister Andy Burnham told the new Cabinet Committee on Artificial Intelligence that the government must work faster to respond to developments in cyberthreats from AI.",
+      "url": "https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development",
+      "source": "The Record",
+      "published": "2026-12-22T16:20:00Z",
+      "actors": []
+    },
+    {
+      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+      "summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+      "source": "BleepingComputer",
+      "published": "2026-12-22T15:36:47Z",
+      "actors": []
+    },
+    {
+      "title": "USPS says it contained cyberattack after finding suspicious activity on servers",
+      "summary": "After discovering the hackers in USPS systems, they “took appropriate steps to investigate, contain, and remediate the activity.”",
+      "url": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
+      "source": "The Record",
+      "published": "2026-12-22T15:30:00Z",
+      "actors": []
+    },
+    {
+      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+      "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a…",
+      "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+      "source": "The Hacker News",
+      "published": "2026-12-22T14:53:38Z",
+      "actors": []
+    },
+    {
+      "title": "Suspected cyberattack disrupts major Russian pharmacy chains",
+      "summary": "Four major Russian pharmacy chains have suspended operations following a suspected cyberattack, leaving customers in Moscow and St. Petersburg unable to purchase medications at affected stores or place orders online.",
+      "url": "https://therecord.media/russia-pharmacies-cyberattack-outage",
+      "source": "The Record",
+      "published": "2026-12-22T14:15:00Z",
+      "actors": []
+    },
+    {
+      "title": "Archetyp dark web marketplace admin gets nine years in prison",
+      "summary": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
+      "source": "BleepingComputer",
+      "published": "2026-12-22T12:17:34Z",
+      "actors": []
+    },
+    {
+      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+      "summary": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are major improvements over their predecessors,…",
+      "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+      "source": "The Hacker News",
+      "published": "2026-12-22T12:01:04Z",
+      "actors": []
+    },
+    {
+      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+      "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically engineered for authorized red-teaming,…",
+      "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+      "source": "The Hacker News",
+      "published": "2026-12-22T12:00:00Z",
+      "actors": []
+    },
     {
       "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
       "summary": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
@@ -24,7 +136,7 @@
       "actors": []
     },
     {
-      "title": "US charges ShinyHunters members of operating BreachForums hacker forum",
+      "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
       "summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
       "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
       "source": "BleepingComputer",
@@ -88,11 +200,11 @@
       "actors": []
     },
     {
-      "title": "British tax agency rejects hack ‘cover-up’ claims after 8.5 million people’s data stolen",
-      "summary": "British lawmakers from three parties are criticizing the country’s tax agency, HM Revenue & Customs, over a 2023 hack that exposed 8.5 million people’s data and the agency’s subsequent decision not to tell them about the breach.",
-      "url": "https://therecord.media/hmrc-denies-cover-up-amid-breach-criticism",
-      "source": "The Record",
-      "published": "2026-12-22T00:00:00Z",
+      "title": "AI Auditors Are Training Up to Find Proof of Governance In Action",
+      "summary": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace; it's being followed and enforced.",
+      "url": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
+      "source": "Dark Reading",
+      "published": "2026-12-21T23:18:38Z",
       "actors": []
     },
     {
@@ -117,14 +229,6 @@
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
       "source": "Dark Reading",
       "published": "2026-12-21T21:48:37Z",
-      "actors": []
-    },
-    {
-      "title": "US unseals indictment of two alleged members of ShinyHunters cybercrime group",
-      "summary": "Two men who already face prosecution in France for cybercrimes have been named in an unsealed U.S. indictment that details their participation in the ShinyHunters gang and the BreachForums forum.",
-      "url": "https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed",
-      "source": "The Record",
-      "published": "2026-12-21T21:20:00Z",
       "actors": []
     },
     {
@@ -184,14 +288,6 @@
       "actors": []
     },
     {
-      "title": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people",
-      "summary": "Nearly two-and-a-half million people had sensitive data stolen during a cyberattack on a key system used by Quest Diagnostics to manage medical test results, the company told the Securities and Exchange Commission.",
-      "url": "https://therecord.media/quest-cyberattack-data-sec",
-      "source": "The Record",
-      "published": "2026-12-21T16:15:00Z",
-      "actors": []
-    },
-    {
       "title": "LastPass warns of new phishing attacks targeting master passwords",
       "summary": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]",
       "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
@@ -232,27 +328,11 @@
       "actors": []
     },
     {
-      "title": "Hackers target Libyan state-owned telecom provider, disrupting government services",
-      "summary": "Tripoli-based Libya Telecom and Technology (LTT) and government responders said they were working to contain an attack on the company, determine its origin and fully restore affected services.",
-      "url": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
-      "source": "The Record",
-      "published": "2026-12-21T15:00:00Z",
-      "actors": []
-    },
-    {
       "title": "America's Cybersecurity Wake-Up Call",
       "summary": "How the US cybersecurity community can put its expertise and know-how behind solutions to today's mounting risk.",
       "url": "https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call",
       "source": "Dark Reading",
       "published": "2026-12-21T14:00:24Z",
-      "actors": []
-    },
-    {
-      "title": "Rail operator Eurostar discloses data breach involving third-party software provider",
-      "summary": "European high-speed rail operator Eurostar disclosed that some customers’ personal and travel information may have been compromised in a cybersecurity incident involving a third-party software provider.",
-      "url": "https://therecord.media/eurostar-cyberattack-europe-trains",
-      "source": "The Record",
-      "published": "2026-12-21T13:15:00Z",
       "actors": []
     },
     {
@@ -344,43 +424,11 @@
       "actors": []
     },
     {
-      "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
-      "summary": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
-      "source": "BleepingComputer",
-      "published": "2026-12-21T03:53:54Z",
-      "actors": []
-    },
-    {
       "title": "ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)",
       "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
       "url": "https://isc.sans.edu/diary/rss/33642",
       "source": "SANS Internet Storm Center",
       "published": "2026-12-21T02:05:17Z",
-      "actors": []
-    },
-    {
-      "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
-      "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
-      "source": "BleepingComputer",
-      "published": "2026-12-20T15:26:44Z",
-      "actors": []
-    },
-    {
-      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
-      "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
-      "source": "BleepingComputer",
-      "published": "2026-12-19T15:26:32Z",
-      "actors": []
-    },
-    {
-      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-      "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-      "source": "BleepingComputer",
-      "published": "2026-12-19T15:17:34Z",
       "actors": []
     },
     {
@@ -438,54 +486,6 @@
       "source": "The Hacker News",
       "published": "2026-12-18T17:45:31Z",
       "actors": []
-    },
-    {
-      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-      "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list of exploited vulnerabilities is below - CVE-2026-146888 (CVSS…",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-      "source": "The Hacker News",
-      "published": "2026-12-18T17:44:35Z",
-      "actors": []
-    },
-    {
-      "title": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk",
-      "summary": "If your team can't report time to ownership, you need to build that metric.",
-      "url": "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk",
-      "source": "Dark Reading",
-      "published": "2026-12-18T15:00:00Z",
-      "actors": []
-    },
-    {
-      "title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
-      "summary": "The G7 Working Group on Cybersecurity says attacks on small and midsize enterprises (SMEs) put supply chains and the great economy at risk.",
-      "url": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
-      "source": "Dark Reading",
-      "published": "2026-12-18T14:00:00Z",
-      "actors": []
-    },
-    {
-      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-      "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories. LiteLLM is an open-source AI gateway that sits between a…",
-      "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
-      "source": "The Hacker News",
-      "published": "2026-12-18T12:02:23Z",
-      "actors": []
-    },
-    {
-      "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-      "summary": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-146868 Mitel MiCollab and MiVoice Unrestricted…",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
-      "source": "CISA Advisories",
-      "published": "2026-12-18T12:00:00Z",
-      "actors": []
-    },
-    {
-      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
-      "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside experts. First signs of the activity…",
-      "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
-      "source": "The Hacker News",
-      "published": "2026-12-18T11:37:38Z",
-      "actors": []
     }
   ],
   "threat_actors": [
@@ -503,9 +503,37 @@
   ],
   "attack_surface": [
     {
+      "cve": "CVE-2026-138442",
+      "title": "CVE-2026-138442 - ServiceNow AI Platform Unsafe Reflection Vulnerability",
+      "summary": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
+      "vendor": "ServiceNow",
+      "product": "ServiceNow AI Platform",
+      "date_added": "2026-12-22",
+      "due_date": "2026-12-25",
+      "ransomware": "Unknown",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
+      "source": "CISA KEV",
+      "published": "2026-12-22T00:00:00Z",
+      "actors": []
+    },
+    {
+      "cve": "CVE-2026-145459",
+      "title": "CVE-2026-145459 - Apple iOS and iPadOS SQL Injection Vulnerability",
+      "summary": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
+      "vendor": "Apple",
+      "product": "iOS and iPadOS",
+      "date_added": "2026-12-22",
+      "due_date": "2026-12-25",
+      "ransomware": "Unknown",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
+      "source": "CISA KEV",
+      "published": "2026-12-22T00:00:00Z",
+      "actors": []
+    },
+    {
       "cve": "CVE-2026-152070",
       "title": "CVE-2026-152070 - Acronis Backup Improper Authorization Vulnerability",
-      "summary": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.",
+      "summary": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation.",
       "vendor": "Acronis",
       "product": "Acronis Backup",
       "date_added": "2026-12-18",
@@ -1310,34 +1338,6 @@
       "due_date": "2026-11-28",
       "ransomware": "Unknown",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133469",
-      "source": "CISA KEV",
-      "published": "2026-11-25T00:00:00Z",
-      "actors": []
-    },
-    {
-      "cve": "CVE-2025-41450",
-      "title": "CVE-2025-41450 - Danfoss AK-SM 800A Series Improper Authentication Vulnerability",
-      "summary": "Danfoss AK-SM 800A Series contains an improper authentication vulnerability that could allow an attacker to generate a web report exposing sensitive information, including internal IP addresses, usernames, and store names.",
-      "vendor": "Danfoss",
-      "product": "AK-SM 800A Series",
-      "date_added": "2026-11-25",
-      "due_date": "2026-12-09",
-      "ransomware": "Unknown",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-41450",
-      "source": "CISA KEV",
-      "published": "2026-11-25T00:00:00Z",
-      "actors": []
-    },
-    {
-      "cve": "CVE-2023-25914",
-      "title": "CVE-2023-25914 - Danfoss AK-SM 800A Series Path Traversal Vulnerability",
-      "summary": "Danfoss AK-SM 800A Series contains a path traversal vulnerability that could allow an attacker to access and read underlying server system files via the XML interface.",
-      "vendor": "Danfoss",
-      "product": "AK-SM 800A Series",
-      "date_added": "2026-11-25",
-      "due_date": "2026-11-28",
-      "ransomware": "Unknown",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-25914",
       "source": "CISA KEV",
       "published": "2026-11-25T00:00:00Z",
       "actors": []
