@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T10:49:18Z",
+  "generated_at": "2026-12-24T17:28:15Z",
   "next_update_hint": "every 3 hours",
   "counts": {
     "osint_news": 150,
@@ -16,11 +16,91 @@
       "actors": []
     },
     {
+      "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+      "summary": "PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers. The software company said it has been made aware of \"complex AI-generated multi-step attacks\" that are being developed and used against…",
+      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "source": "The Hacker News",
+      "published": "2026-12-24T16:02:30Z",
+      "actors": []
+    },
+    {
+      "title": "Pentagon turns to private sector to bolster offensive cyber capabilities",
+      "summary": "The move marks another significant shift by the Trump administration from the more restrained approach practiced by previous ones for fear of geopolitical blowback or online escalation between nation-states.",
+      "url": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
+      "source": "The Record",
+      "published": "2026-12-24T15:00:00Z",
+      "actors": []
+    },
+    {
+      "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
+      "summary": "Security culture works best when the dull, essential routines become the easiest thing for people to do.",
+      "url": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
+      "source": "Dark Reading",
+      "published": "2026-12-24T14:30:00Z",
+      "actors": []
+    },
+    {
+      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+      "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which shared its findings with The Hacker News ahead of publication,…",
+      "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+      "source": "The Hacker News",
+      "published": "2026-12-24T14:09:37Z",
+      "actors": []
+    },
+    {
+      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+      "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea of which time zone…",
+      "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+      "source": "The Hacker News",
+      "published": "2026-12-24T14:06:20Z",
+      "actors": []
+    },
+    {
+      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+      "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+      "source": "BleepingComputer",
+      "published": "2026-12-24T14:00:43Z",
+      "actors": []
+    },
+    {
+      "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
+      "summary": "The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate.",
+      "url": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
+      "source": "Dark Reading",
+      "published": "2026-12-24T14:00:33Z",
+      "actors": []
+    },
+    {
+      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+      "source": "BleepingComputer",
+      "published": "2026-12-24T13:02:50Z",
+      "actors": []
+    },
+    {
+      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+      "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+      "source": "BleepingComputer",
+      "published": "2026-12-24T10:50:25Z",
+      "actors": []
+    },
+    {
       "title": "MongoDB warns of critical flaw enabling admin password resets",
       "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
       "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
       "source": "BleepingComputer",
       "published": "2026-12-24T09:49:51Z",
+      "actors": []
+    },
+    {
+      "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
+      "summary": "SpaceX said Wednesday that it was behind the restrictions that cut satellite internet connections to fast-moving Ukrainian military drones in October, two months after its founder, Elon Musk, said such decisions rested with the U.S. government.",
+      "url": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
+      "source": "The Record",
+      "published": "2026-12-24T09:30:00Z",
       "actors": []
     },
     {
@@ -56,11 +136,11 @@
       "actors": []
     },
     {
-      "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
-      "summary": "SpaceX said Wednesday that it was behind the restrictions that cut satellite internet connections to fast-moving Ukrainian military drones in October, two months after its founder, Elon Musk, said such decisions rested with the U.S. government.",
-      "url": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
-      "source": "The Record",
-      "published": "2026-12-24T00:00:00Z",
+      "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
+      "summary": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.",
+      "url": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
+      "source": "Dark Reading",
+      "published": "2026-12-23T22:51:14Z",
       "actors": []
     },
     {
@@ -109,6 +189,14 @@
       "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
       "source": "The Hacker News",
       "published": "2026-12-23T19:36:16Z",
+      "actors": []
+    },
+    {
+      "title": "Healthcare Gets New AI-Focused Playbooks",
+      "summary": "Two new playbooks from the Coalition for Health AI aim to help healthcare organizations defend against AI attacks and strengthen security operations.",
+      "url": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
+      "source": "Dark Reading",
+      "published": "2026-12-23T18:49:38Z",
       "actors": []
     },
     {
@@ -173,14 +261,6 @@
       "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
       "source": "The Hacker News",
       "published": "2026-12-23T15:29:06Z",
-      "actors": []
-    },
-    {
-      "title": "Suspected scam compound boss extradited to US from Japan",
-      "summary": "Chinese national Su Yuanmiao appeared in a U.S. federal court on Tuesday — the first time a suspected leader of the scamming industry in Southeast Asia has been brought to the U.S. to face charges.",
-      "url": "https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us",
-      "source": "The Record",
-      "published": "2026-12-23T15:20:00Z",
       "actors": []
     },
     {
@@ -352,14 +432,6 @@
       "actors": []
     },
     {
-      "title": "German police investigate teen behind AI-built Prime Market drug platform",
-      "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
-      "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
-      "source": "BleepingComputer",
-      "published": "2026-12-22T18:50:58Z",
-      "actors": []
-    },
-    {
       "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
       "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. The attacker got in late last week and moved through…",
       "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
@@ -373,22 +445,6 @@
       "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
       "source": "The Hacker News",
       "published": "2026-12-22T17:31:20Z",
-      "actors": []
-    },
-    {
-      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
-      "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
-      "source": "BleepingComputer",
-      "published": "2026-12-22T16:32:08Z",
-      "actors": []
-    },
-    {
-      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
-      "summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
-      "source": "BleepingComputer",
-      "published": "2026-12-22T15:36:47Z",
       "actors": []
     },
     {
@@ -429,62 +485,6 @@
       "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
       "source": "The Hacker News",
       "published": "2026-12-22T08:51:20Z",
-      "actors": []
-    },
-    {
-      "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
-      "summary": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH), 23, of Bolbec, France, and Rafael Lenoir…",
-      "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
-      "source": "The Hacker News",
-      "published": "2026-12-22T07:33:08Z",
-      "actors": []
-    },
-    {
-      "title": "1.1.1.1 Leaves Belgium: What About Your IoT Devices?, (Tue, Dec 22nd)",
-      "summary": "Being based in Belgium, I&#;x26;#;39;m directly affected by the latest \"belgian joke\": Merely blocking a critical internet resource. From January 9, 2027, Cloudflare's public resolver (1.1.1.1) will stop giving valid answers to Belgian IP addresses[ 1 ]. The cutoff was first announced for January 2, then postponed by…",
-      "url": "https://isc.sans.edu/diary/rss/33648",
-      "source": "SANS Internet Storm Center",
-      "published": "2026-12-22T06:48:16Z",
-      "actors": []
-    },
-    {
-      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-      "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite…",
-      "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-      "source": "The Hacker News",
-      "published": "2026-12-22T02:39:40Z",
-      "actors": []
-    },
-    {
-      "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
-      "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the moniker Storm-3429. \"The activity…",
-      "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
-      "source": "The Hacker News",
-      "published": "2026-12-22T02:28:11Z",
-      "actors": []
-    },
-    {
-      "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
-      "summary": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate and assess unusual activity,\" Click said…",
-      "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
-      "source": "The Hacker News",
-      "published": "2026-12-22T02:26:28Z",
-      "actors": []
-    },
-    {
-      "title": "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)",
-      "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-      "url": "https://isc.sans.edu/diary/rss/33646",
-      "source": "SANS Internet Storm Center",
-      "published": "2026-12-22T02:00:02Z",
-      "actors": []
-    },
-    {
-      "title": "AI Auditors Are Training Up to Find Proof of Governance in Action",
-      "summary": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace.",
-      "url": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
-      "source": "Dark Reading",
-      "published": "2026-12-21T23:18:38Z",
       "actors": []
     }
   ],
