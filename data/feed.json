@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T07:51:40Z",
+  "generated_at": "2026-12-26T14:35:33Z",
   "next_update_hint": "every 3 hours",
   "counts": {
     "osint_news": 150,
@@ -13,6 +13,22 @@
       "url": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
       "source": "Dark Reading",
       "published": "2027-02-09T16:00:00Z",
+      "actors": []
+    },
+    {
+      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+      "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+      "source": "BleepingComputer",
+      "published": "2026-12-26T14:31:40Z",
+      "actors": []
+    },
+    {
+      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction…",
+      "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+      "source": "The Hacker News",
+      "published": "2026-12-26T08:47:44Z",
       "actors": []
     },
     {
@@ -458,14 +474,6 @@
       "actors": []
     },
     {
-      "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
-      "summary": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
-      "source": "BleepingComputer",
-      "published": "2026-12-23T08:30:49Z",
-      "actors": []
-    },
-    {
       "title": "Wireshark's Process Metadata Capture, (Wed, Dec 23rd)",
       "summary": "Wireshark has a new feature: process metadata capture.",
       "url": "https://isc.sans.edu/diary/rss/33650",
@@ -479,14 +487,6 @@
       "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
       "source": "The Hacker News",
       "published": "2026-12-23T08:21:46Z",
-      "actors": []
-    },
-    {
-      "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
-      "summary": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen credentials alone can leave the attackers a way back in. The company…",
-      "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
-      "source": "The Hacker News",
-      "published": "2026-12-23T08:06:55Z",
       "actors": []
     }
   ],
