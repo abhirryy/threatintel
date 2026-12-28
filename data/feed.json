@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T03:24:30Z",
+  "generated_at": "2026-12-28T12:07:21Z",
   "next_update_hint": "every 3 hours",
   "counts": {
     "osint_news": 150,
@@ -13,6 +13,38 @@
       "url": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
       "source": "Dark Reading",
       "published": "2027-02-09T16:00:00Z",
+      "actors": []
+    },
+    {
+      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+      "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists. The advisory, published yesterday on the Cacti project's…",
+      "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+      "source": "The Hacker News",
+      "published": "2026-12-28T05:46:55Z",
+      "actors": []
+    },
+    {
+      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected sandbox may have…",
+      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "source": "The Hacker News",
+      "published": "2026-12-28T04:34:56Z",
+      "actors": []
+    },
+    {
+      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+      "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories…",
+      "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+      "source": "The Hacker News",
+      "published": "2026-12-28T04:16:20Z",
+      "actors": []
+    },
+    {
+      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+      "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code. HaloPSA is a platform that managed service providers (MSPs) and IT…",
+      "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+      "source": "The Hacker News",
+      "published": "2026-12-28T03:49:24Z",
       "actors": []
     },
     {
@@ -455,38 +487,6 @@
       "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
       "source": "The Hacker News",
       "published": "2026-12-23T12:09:21Z",
-      "actors": []
-    },
-    {
-      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-      "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability CVE-2026-144980 Six Apart Movable Type Observable Discrepancy Vulnerability CVE-2026-156441 Quantum CatDV…",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-      "source": "CISA Advisories",
-      "published": "2026-12-23T12:00:00Z",
-      "actors": []
-    },
-    {
-      "title": "Why Helpdesk Verification Has to Work Both Ways",
-      "summary": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session to fix it. Could they open Quick Assist and enter the code IT is about to send? Add the time pressure most social…",
-      "url": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
-      "source": "The Hacker News",
-      "published": "2026-12-23T11:43:04Z",
-      "actors": []
-    },
-    {
-      "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
-      "summary": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej Times (\"khaleejtimes[.]com\"), one of the Gulf's largest English-language newspapers and digital news outlets. \"Add the…",
-      "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
-      "source": "The Hacker News",
-      "published": "2026-12-23T11:41:17Z",
-      "actors": []
-    },
-    {
-      "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
-      "summary": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hired to investigate. The services that had issued those credentials still accepted…",
-      "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
-      "source": "The Hacker News",
-      "published": "2026-12-23T10:00:46Z",
       "actors": []
     }
   ],
