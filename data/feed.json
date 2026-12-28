@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T12:07:21Z",
+  "generated_at": "2026-12-28T22:22:45Z",
   "next_update_hint": "every 3 hours",
   "counts": {
     "osint_news": 150,
@@ -13,6 +13,158 @@
       "url": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
       "source": "Dark Reading",
       "published": "2027-02-09T16:00:00Z",
+      "actors": []
+    },
+    {
+      "title": "Blackboard confirms security breach behind global LMS outage",
+      "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+      "source": "BleepingComputer",
+      "published": "2026-12-28T21:37:41Z",
+      "actors": []
+    },
+    {
+      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+      "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+      "source": "BleepingComputer",
+      "published": "2026-12-28T19:59:35Z",
+      "actors": []
+    },
+    {
+      "title": "University of Arizona delays classes after cyberattack",
+      "summary": "A cyberattack forced the University of Arizona to shut down most campus systems and delay winter classes.",
+      "url": "https://therecord.media/arizona-cyberattack-university-ai",
+      "source": "The Record",
+      "published": "2026-12-28T19:15:00Z",
+      "actors": []
+    },
+    {
+      "title": "Cyberattack disrupts access to hundreds of scientific journals",
+      "summary": "Springer Nature, which reportedly hosts more than 13 percent of the world’s scientific papers, said in a Sunday press release that there is no evidence that research records have been affected by the breach.",
+      "url": "https://therecord.media/cyberattack-disrupts-access-to-science-journals",
+      "source": "The Record",
+      "published": "2026-12-28T18:59:00Z",
+      "actors": []
+    },
+    {
+      "title": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees",
+      "summary": "The fraudulent emails, sent in German and English, claimed there was a security threat to the 40th Chaos Communication Congress (40C3) and its attendees.",
+      "url": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
+      "source": "The Record",
+      "published": "2026-12-28T17:15:00Z",
+      "actors": []
+    },
+    {
+      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+      "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool…",
+      "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+      "source": "The Hacker News",
+      "published": "2026-12-28T17:00:39Z",
+      "actors": []
+    },
+    {
+      "title": "Coinbase confirms security incident after $84 million stolen on Christmas Day",
+      "summary": "Coinbase suffered a security incident on Christmas that involved the theft of more than $80 million worth of cryptocurrency.",
+      "url": "https://therecord.media/coinbase-crypto-theft-cyberattack",
+      "source": "The Record",
+      "published": "2026-12-28T16:45:00Z",
+      "actors": []
+    },
+    {
+      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+      "summary": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts. The activity, detailed by Broadcom's cybersecurity division,…",
+      "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+      "source": "The Hacker News",
+      "published": "2026-12-28T16:27:40Z",
+      "actors": []
+    },
+    {
+      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+      "summary": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took place on December 24, 2026, involved backdoored versions 1.1.5 to 1.1.13 that run a credential…",
+      "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+      "source": "The Hacker News",
+      "published": "2026-12-28T16:09:24Z",
+      "actors": []
+    },
+    {
+      "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+      "summary": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware kit, according to SafeDep, is split across the three packages so that no single package detonates the…",
+      "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+      "source": "The Hacker News",
+      "published": "2026-12-28T16:04:50Z",
+      "actors": []
+    },
+    {
+      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+      "summary": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI. To that end, the company has updated its Generative AI Prohibited Use…",
+      "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+      "source": "The Hacker News",
+      "published": "2026-12-28T15:47:05Z",
+      "actors": []
+    },
+    {
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "source": "BleepingComputer",
+      "published": "2026-12-28T15:45:22Z",
+      "actors": []
+    },
+    {
+      "title": "Anthropic removes Claude app system scanner after privacy backlash",
+      "summary": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+      "source": "BleepingComputer",
+      "published": "2026-12-28T15:23:54Z",
+      "actors": []
+    },
+    {
+      "title": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
+      "summary": "A prominent French law firm whose clients have included Telegram founder Pavel Durov and former French President Nicolas Sarkozy confirmed over the weekend that it was hit by a cyberattack after a ransomware group claimed responsibility for the incident.",
+      "url": "https://therecord.media/france-cyberattack-ransomware-anubis",
+      "source": "The Record",
+      "published": "2026-12-28T14:45:00Z",
+      "actors": []
+    },
+    {
+      "title": "Microsoft to disable Exchange Online basic auth by default in January",
+      "summary": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+      "source": "BleepingComputer",
+      "published": "2026-12-28T14:39:18Z",
+      "actors": []
+    },
+    {
+      "title": "Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?",
+      "summary": "A year after Dark Reading’s 2026 prediction roundup, the results show which cybersecurity trends accelerated, which stalled, and where AI changed the story without rewriting the fundamentals.",
+      "url": "https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation",
+      "source": "Dark Reading",
+      "published": "2026-12-28T14:00:00Z",
+      "actors": []
+    },
+    {
+      "title": "Microsoft Teams now lets admins block custom file extensions",
+      "summary": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+      "source": "BleepingComputer",
+      "published": "2026-12-28T13:28:56Z",
+      "actors": []
+    },
+    {
+      "title": "Academic publishing giant Springer Nature hit by cyberattack",
+      "summary": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+      "source": "BleepingComputer",
+      "published": "2026-12-28T12:23:41Z",
+      "actors": []
+    },
+    {
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability CVE-2026-152654 SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel…",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "source": "CISA Advisories",
+      "published": "2026-12-28T12:00:00Z",
       "actors": []
     },
     {
@@ -226,14 +378,6 @@
       "actors": []
     },
     {
-      "title": "Pentagon turns to private sector to bolster offensive cyber capabilities",
-      "summary": "The move marks another significant shift by the Trump administration from the more restrained approach practiced by previous ones for fear of geopolitical blowback or online escalation between nation-states.",
-      "url": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
-      "source": "The Record",
-      "published": "2026-12-24T15:00:00Z",
-      "actors": []
-    },
-    {
       "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
       "summary": "Security culture works best when the dull, essential routines become the easiest thing for people to do.",
       "url": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
@@ -271,38 +415,6 @@
       "url": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
       "source": "Dark Reading",
       "published": "2026-12-24T14:00:33Z",
-      "actors": []
-    },
-    {
-      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-      "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-      "source": "BleepingComputer",
-      "published": "2026-12-24T13:02:50Z",
-      "actors": []
-    },
-    {
-      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-      "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-      "source": "BleepingComputer",
-      "published": "2026-12-24T10:50:25Z",
-      "actors": []
-    },
-    {
-      "title": "MongoDB warns of critical flaw enabling admin password resets",
-      "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-      "source": "BleepingComputer",
-      "published": "2026-12-24T09:49:51Z",
-      "actors": []
-    },
-    {
-      "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
-      "summary": "SpaceX said Wednesday that it was behind the restrictions that cut satellite internet connections to fast-moving Ukrainian military drones in October, two months after its founder, Elon Musk, said such decisions rested with the U.S. government.",
-      "url": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
-      "source": "The Record",
-      "published": "2026-12-24T09:30:00Z",
       "actors": []
     },
     {
@@ -346,43 +458,11 @@
       "actors": []
     },
     {
-      "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
-      "summary": "New York state's Department of Financial Services said MoneyGram violated several cybersecurity regulations before the attack. The digital payment company said it was pleased to have resolved the lawsuit.",
-      "url": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
-      "source": "The Record",
-      "published": "2026-12-23T21:25:00Z",
-      "actors": []
-    },
-    {
-      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-      "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-      "source": "BleepingComputer",
-      "published": "2026-12-23T20:56:29Z",
-      "actors": []
-    },
-    {
-      "title": "Australian agencies pause online services over holidays to thwart hackers",
-      "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-      "source": "BleepingComputer",
-      "published": "2026-12-23T20:19:22Z",
-      "actors": []
-    },
-    {
       "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
       "summary": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come.",
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
       "source": "Dark Reading",
       "published": "2026-12-23T20:00:16Z",
-      "actors": []
-    },
-    {
-      "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
-      "summary": "The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S.",
-      "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
-      "source": "The Record",
-      "published": "2026-12-23T20:00:00Z",
       "actors": []
     },
     {
@@ -402,91 +482,11 @@
       "actors": []
     },
     {
-      "title": "W3C resets all account passwords after hackers breach its systems",
-      "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-      "source": "BleepingComputer",
-      "published": "2026-12-23T18:33:14Z",
-      "actors": []
-    },
-    {
-      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-      "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-      "source": "BleepingComputer",
-      "published": "2026-12-23T17:40:49Z",
-      "actors": []
-    },
-    {
       "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
       "summary": "A single campaign combines credential-stealing malware, ClickFix attacks, and payment skimming to profit off compromised WordPress admins, visitors, and shoppers.",
       "url": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
       "source": "Dark Reading",
       "published": "2026-12-23T17:05:31Z",
-      "actors": []
-    },
-    {
-      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
-      "summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp accounts, sending…",
-      "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
-      "source": "The Hacker News",
-      "published": "2026-12-23T16:50:51Z",
-      "actors": []
-    },
-    {
-      "title": "Fidelity becomes latest UK investment platform to report data breach",
-      "summary": "The British arm of Fidelity International joins Hargreaves Lansdown and AJ Bell amid an outbreak of cyber incidents against U.K. investment platforms in the run-up to Christmas.",
-      "url": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
-      "source": "The Record",
-      "published": "2026-12-23T16:30:00Z",
-      "actors": []
-    },
-    {
-      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-      "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations that let new users…",
-      "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-      "source": "The Hacker News",
-      "published": "2026-12-23T16:09:00Z",
-      "actors": []
-    },
-    {
-      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
-      "summary": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory yesterday. The flaw is reachable by any user with the Viewer role, which lets someone view…",
-      "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
-      "source": "The Hacker News",
-      "published": "2026-12-23T15:43:25Z",
-      "actors": []
-    },
-    {
-      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
-      "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker remote access to…",
-      "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
-      "source": "The Hacker News",
-      "published": "2026-12-23T15:29:06Z",
-      "actors": []
-    },
-    {
-      "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
-      "summary": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed only a DNSSEC-signed domain of their own to make a vulnerable resolver serve forged answers for…",
-      "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
-      "source": "The Hacker News",
-      "published": "2026-12-23T12:56:04Z",
-      "actors": []
-    },
-    {
-      "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
-      "summary": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces and virtual network…",
-      "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
-      "source": "The Hacker News",
-      "published": "2026-12-23T12:16:48Z",
-      "actors": []
-    },
-    {
-      "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
-      "summary": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affected customers. Which systems the…",
-      "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
-      "source": "The Hacker News",
-      "published": "2026-12-23T12:09:21Z",
       "actors": []
     }
   ],
@@ -515,6 +515,48 @@
     }
   ],
   "attack_surface": [
+    {
+      "cve": "CVE-2026-152654",
+      "title": "CVE-2026-152654 - SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "summary": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable,…",
+      "vendor": "SonicWall",
+      "product": "SMA1000 Appliances",
+      "date_added": "2026-12-28",
+      "due_date": "2026-12-31",
+      "ransomware": "Unknown",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
+      "source": "CISA KEV",
+      "published": "2026-12-28T00:00:00Z",
+      "actors": []
+    },
+    {
+      "cve": "CVE-2026-139968",
+      "title": "CVE-2026-139968 - Six Apart Movable Type Code Injection Vulnerability",
+      "summary": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "date_added": "2026-12-28",
+      "due_date": "2026-12-31",
+      "ransomware": "Unknown",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968",
+      "source": "CISA KEV",
+      "published": "2026-12-28T00:00:00Z",
+      "actors": []
+    },
+    {
+      "cve": "CVE-2026-155261",
+      "title": "CVE-2026-155261 - Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+      "summary": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application,…",
+      "vendor": "Rocket Software",
+      "product": "Rocket Terminal Emulator",
+      "date_added": "2026-12-28",
+      "due_date": "2026-12-31",
+      "ransomware": "Unknown",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261",
+      "source": "CISA KEV",
+      "published": "2026-12-28T00:00:00Z",
+      "actors": []
+    },
     {
       "cve": "CVE-2026-156442",
       "title": "CVE-2026-156442 - Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
@@ -1311,48 +1353,6 @@
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887",
       "source": "CISA KEV",
       "published": "2026-12-03T00:00:00Z",
-      "actors": []
-    },
-    {
-      "cve": "CVE-2026-125160",
-      "title": "CVE-2026-125160 - TYPO3 CMS Information Disclosure Vulnerability",
-      "summary": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected configurations.",
-      "vendor": "TYPO3",
-      "product": "TYPO3 CMS",
-      "date_added": "2026-11-30",
-      "due_date": "2026-12-14",
-      "ransomware": "Unknown",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160",
-      "source": "CISA KEV",
-      "published": "2026-11-30T00:00:00Z",
-      "actors": []
-    },
-    {
-      "cve": "CVE-2026-61500",
-      "title": "CVE-2026-61500 - Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
-      "summary": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via…",
-      "vendor": "Rejetto",
-      "product": "HTTP File Server (HFS)",
-      "date_added": "2026-11-30",
-      "due_date": "2026-12-03",
-      "ransomware": "Unknown",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500",
-      "source": "CISA KEV",
-      "published": "2026-11-30T00:00:00Z",
-      "actors": []
-    },
-    {
-      "cve": "CVE-2026-120705",
-      "title": "CVE-2026-120705 - OSGeo GeoServer XML Injection Vulnerability",
-      "summary": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored query. This…",
-      "vendor": "OSGeo",
-      "product": "GeoServer",
-      "date_added": "2026-11-27",
-      "due_date": "2026-11-30",
-      "ransomware": "Unknown",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705",
-      "source": "CISA KEV",
-      "published": "2026-11-27T00:00:00Z",
       "actors": []
     }
   ]
