@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T16:29:26Z",
+  "generated_at": "2026-12-30T22:23:40Z",
   "next_update_hint": "every 3 hours",
   "counts": {
     "osint_news": 150,
@@ -13,6 +13,46 @@
       "url": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
       "source": "Dark Reading",
       "published": "2027-02-09T16:00:00Z",
+      "actors": []
+    },
+    {
+      "title": "Intelligence and security agencies specify four cryptologic algorithms that need attention now",
+      "summary": "The NSA and several other agencies took an extra step in trying to warn about specific vulnerable cryptologic algorithms, saying organizations should replace four for higher-security, post-quantum encryption.",
+      "url": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
+      "source": "The Record",
+      "published": "2026-12-30T22:00:00Z",
+      "actors": []
+    },
+    {
+      "title": "Snap to pay $350 million and make sweeping changes in deal over child safety harms",
+      "summary": "A proposed settlement with dozens of state attorneys general includes significant changes to how Snapchat will treat minors.",
+      "url": "https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement",
+      "source": "The Record",
+      "published": "2026-12-30T20:52:00Z",
+      "actors": []
+    },
+    {
+      "title": "Rhode Island cancels New Year court dates after cyberattack",
+      "summary": "The Rhode Island Judiciary said the incident began on Sunday, December 27 and forced the court’s Chief Justice to issue an executive order suspending court dates until January 6.",
+      "url": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
+      "source": "The Record",
+      "published": "2026-12-30T19:55:00Z",
+      "actors": []
+    },
+    {
+      "title": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand",
+      "summary": "A Singapore nonprofit providing HIV prevention and treatment said it received a ransom demand from a hacker claiming to have breached its testing registration system, the latest in a string of cyber incidents affecting the country.",
+      "url": "https://therecord.media/singapore-cyberattacks-hiv-ai",
+      "source": "The Record",
+      "published": "2026-12-30T18:30:00Z",
+      "actors": []
+    },
+    {
+      "title": "Princess Cruises phishing emails use real customer booking data",
+      "summary": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+      "source": "BleepingComputer",
+      "published": "2026-12-30T16:31:42Z",
       "actors": []
     },
     {
@@ -80,19 +120,19 @@
       "actors": []
     },
     {
-      "title": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
-      "summary": "A hacker used autonomous artificial intelligence to scan Uzbekistan’s internet infrastructure and reportedly gained access to dozens of systems in approximately 16 hours, according to new research.",
-      "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
-      "source": "The Record",
-      "published": "2026-12-30T13:00:00Z",
-      "actors": []
-    },
-    {
       "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
       "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
       "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
       "source": "BleepingComputer",
       "published": "2026-12-30T12:51:52Z",
+      "actors": []
+    },
+    {
+      "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+      "summary": "CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-13403 Trellix HX Console Server-Side Request Forgery Vulnerability CVE-2026-94182 PaperCut NG/MF Weak Authentication Vulnerability CVE-2026-107101 Trellix HX Console…",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+      "source": "CISA Advisories",
+      "published": "2026-12-30T12:00:00Z",
       "actors": []
     },
     {
@@ -160,14 +200,6 @@
       "actors": []
     },
     {
-      "title": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
-      "summary": "The director of Wyoming's Department of Enterprise Technology Service said the state had “experienced a series of separate, similarly styled cyberattacks targeting state websites and infrastructure.”",
-      "url": "https://therecord.media/wyoming-state-government-cyberattacks",
-      "source": "The Record",
-      "published": "2026-12-29T21:19:00Z",
-      "actors": []
-    },
-    {
       "title": "PaperCut patches seven flaws exploited in zero-day attacks",
       "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
       "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
@@ -176,27 +208,11 @@
       "actors": []
     },
     {
-      "title": "Sony notifies players their data may be used for AI training, months after changing privacy policy",
-      "summary": "Sony quietly changed its privacy policy in September to state that it can use PlayStation customers’ personal data to train artificial intelligence.",
-      "url": "https://therecord.media/playstation-privacy-policy-ai",
-      "source": "The Record",
-      "published": "2026-12-29T19:45:00Z",
-      "actors": []
-    },
-    {
       "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
       "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
       "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
       "source": "BleepingComputer",
       "published": "2026-12-29T19:17:32Z",
-      "actors": []
-    },
-    {
-      "title": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
-      "summary": "Two university students in Vienna who bought second-hand Starlink dishes found a way to seize control of one of the satellite terminals’ operating systems, earning a $100,000 bug bounty from SpaceX.",
-      "url": "https://therecord.media/starlink-hack-vienna-students",
-      "source": "The Record",
-      "published": "2026-12-29T16:45:00Z",
       "actors": []
     },
     {
@@ -344,14 +360,6 @@
       "actors": []
     },
     {
-      "title": "Citrix discloses breach, urges customers to rotate credentials",
-      "summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
-      "source": "BleepingComputer",
-      "published": "2026-12-29T08:14:58Z",
-      "actors": []
-    },
-    {
       "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
       "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary…",
       "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
@@ -477,14 +485,6 @@
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
       "source": "CISA Advisories",
       "published": "2026-12-28T12:00:00Z",
-      "actors": []
-    },
-    {
-      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-      "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists. The advisory, published yesterday on the Cacti project's…",
-      "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
-      "source": "The Hacker News",
-      "published": "2026-12-28T05:46:55Z",
       "actors": []
     }
   ],
