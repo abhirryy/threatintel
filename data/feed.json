@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T08:35:10Z",
+  "generated_at": "2026-12-30T16:29:26Z",
   "next_update_hint": "every 3 hours",
   "counts": {
     "osint_news": 150,
@@ -13,6 +13,102 @@
       "url": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
       "source": "Dark Reading",
       "published": "2027-02-09T16:00:00Z",
+      "actors": []
+    },
+    {
+      "title": "People Remember how you Make them Feel, (Wed, Dec 30th)",
+      "summary": "All Human, No AI (yes spellcheck)... It has been a sincere privilege Dr J! At first, when I sat down to write this, it was going to be a harsh rant on physical security and human behavior, staring at the copious volumes of books I overpaid for, on my shelves and seeing how long I can make this run on sentence go, to…",
+      "url": "https://isc.sans.edu/diary/rss/33662",
+      "source": "SANS Internet Storm Center",
+      "published": "2026-12-30T15:45:03Z",
+      "actors": []
+    },
+    {
+      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+      "summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+      "source": "BleepingComputer",
+      "published": "2026-12-30T15:26:18Z",
+      "actors": []
+    },
+    {
+      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+      "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on December 24, 2026, scanned 9,337 Citrix NetScaler endpoints located in 69 countries for CVE-2026-19490…",
+      "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+      "source": "The Hacker News",
+      "published": "2026-12-30T15:18:58Z",
+      "actors": []
+    },
+    {
+      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+      "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-severity flaws is below - CVE-2026-162355 (CVSS score: 9.6) - An external control of file name or path…",
+      "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+      "source": "The Hacker News",
+      "published": "2026-12-30T15:07:26Z",
+      "actors": []
+    },
+    {
+      "title": "Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates",
+      "summary": "The two areas have vied for the questionable honor of riskiest region in 2026, with more than 3,400 attacks targeting organizations, on average, each week.",
+      "url": "https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation",
+      "source": "Dark Reading",
+      "published": "2026-12-30T14:00:00Z",
+      "actors": []
+    },
+    {
+      "title": "Apache Software Foundation discloses breach, resets credentials",
+      "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+      "source": "BleepingComputer",
+      "published": "2026-12-30T13:58:29Z",
+      "actors": []
+    },
+    {
+      "title": "Slovakia confirms cyberattack on government systems",
+      "summary": "Slovakia’s Government Office — a body supporting the prime minister and cabinet — has taken some services offline as a precaution following a cyberattack.",
+      "url": "https://therecord.media/slovakia-cyberattack-government-office",
+      "source": "The Record",
+      "published": "2026-12-30T13:15:00Z",
+      "actors": []
+    },
+    {
+      "title": "Webinar: Why protecting passwords is no longer enough",
+      "summary": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+      "source": "BleepingComputer",
+      "published": "2026-12-30T13:10:18Z",
+      "actors": []
+    },
+    {
+      "title": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
+      "summary": "A hacker used autonomous artificial intelligence to scan Uzbekistan’s internet infrastructure and reportedly gained access to dozens of systems in approximately 16 hours, according to new research.",
+      "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
+      "source": "The Record",
+      "published": "2026-12-30T13:00:00Z",
+      "actors": []
+    },
+    {
+      "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+      "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
+      "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+      "source": "BleepingComputer",
+      "published": "2026-12-30T12:51:52Z",
+      "actors": []
+    },
+    {
+      "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+      "summary": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat Labs, the malware can steal browser passwords, cryptocurrency wallet data, and credentials for…",
+      "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+      "source": "The Hacker News",
+      "published": "2026-12-30T11:42:48Z",
+      "actors": []
+    },
+    {
+      "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+      "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+      "source": "BleepingComputer",
+      "published": "2026-12-30T09:16:32Z",
       "actors": []
     },
     {
@@ -136,14 +232,6 @@
       "actors": []
     },
     {
-      "title": "Testing environment for two AI models penetrated by attacker, Google says",
-      "summary": "A cyber intruder was able to exploit a vulnerability involving a Google employee credential to steal copies of the Gemini 4 Hydrogen and Gemini 4 Carbon AI models from a testing environment, the company said.",
-      "url": "https://therecord.media/google-gemini-cyberattack-ai",
-      "source": "The Record",
-      "published": "2026-12-29T15:45:00Z",
-      "actors": []
-    },
-    {
       "title": "ISC Stormcast For Tuesday, December 29th, 2026 https://isc.sans.edu/podcastdetail/10232, (Tue, Dec 29th)",
       "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
       "url": "https://isc.sans.edu/diary/rss/33660",
@@ -181,14 +269,6 @@
       "url": "https://www.darkreading.com/cyber-risk/panic-prepare-nothing-paradox-crisis-prevention",
       "source": "Dark Reading",
       "published": "2026-12-29T14:00:00Z",
-      "actors": []
-    },
-    {
-      "title": "Citrix says breach exposed customers’ device management credentials",
-      "summary": "Citrix said an attacker broke into one of its cloud services on Christmas Eve and stole customer data, potentially exposing the passwords and keys organizations use to manage their employees’ phones and laptops.",
-      "url": "https://therecord.media/citrix-cyberattack-breach-cloud",
-      "source": "The Record",
-      "published": "2026-12-29T13:30:00Z",
       "actors": []
     },
     {
@@ -336,30 +416,6 @@
       "actors": []
     },
     {
-      "title": "Japan suspends some online services after My Number Portal breach",
-      "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
-      "source": "BleepingComputer",
-      "published": "2026-12-28T22:51:08Z",
-      "actors": []
-    },
-    {
-      "title": "Blackboard confirms security breach behind global LMS outage",
-      "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
-      "source": "BleepingComputer",
-      "published": "2026-12-28T21:37:41Z",
-      "actors": []
-    },
-    {
-      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-      "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
-      "source": "BleepingComputer",
-      "published": "2026-12-28T19:59:35Z",
-      "actors": []
-    },
-    {
       "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
       "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool…",
       "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
@@ -400,22 +456,6 @@
       "actors": []
     },
     {
-      "title": "Mistral AI discloses breach, asks users to rotate credentials",
-      "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-      "source": "BleepingComputer",
-      "published": "2026-12-28T15:45:22Z",
-      "actors": []
-    },
-    {
-      "title": "Anthropic removes Claude app system scanner after privacy backlash",
-      "summary": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
-      "source": "BleepingComputer",
-      "published": "2026-12-28T15:23:54Z",
-      "actors": []
-    },
-    {
       "title": "A Tour of Hacktivism in the United States",
       "summary": "Dark Reading Confidential Episode 24: Threat landscape experts offer an overview of hacktivism in the US, including what is and isn't hacktivism, and who needs to care about it.",
       "url": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states",
@@ -446,46 +486,6 @@
       "source": "The Hacker News",
       "published": "2026-12-28T05:46:55Z",
       "actors": []
-    },
-    {
-      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
-      "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected sandbox may have…",
-      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
-      "source": "The Hacker News",
-      "published": "2026-12-28T04:34:56Z",
-      "actors": []
-    },
-    {
-      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-      "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories…",
-      "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
-      "source": "The Hacker News",
-      "published": "2026-12-28T04:16:20Z",
-      "actors": []
-    },
-    {
-      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
-      "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code. HaloPSA is a platform that managed service providers (MSPs) and IT…",
-      "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
-      "source": "The Hacker News",
-      "published": "2026-12-28T03:49:24Z",
-      "actors": []
-    },
-    {
-      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
-      "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it. Patch 9.2.1608…",
-      "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
-      "source": "The Hacker News",
-      "published": "2026-12-28T03:04:29Z",
-      "actors": []
-    },
-    {
-      "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
-      "summary": "Wireshark release 5.0.1 fixes 17 vulnerabilities and 8 bugs.",
-      "url": "https://isc.sans.edu/diary/rss/33656",
-      "source": "SANS Internet Storm Center",
-      "published": "2026-12-27T09:37:43Z",
-      "actors": []
     }
   ],
   "threat_actors": [
@@ -513,6 +513,118 @@
     }
   ],
   "attack_surface": [
+    {
+      "cve": "CVE-2026-107105",
+      "title": "CVE-2026-107105 - Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "summary": "Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application authorization controls and upload arbitrary files to the security-content update…",
+      "vendor": "Trellix",
+      "product": "Trellix HX Console",
+      "date_added": "2026-12-30",
+      "due_date": "2027-01-02",
+      "ransomware": "Unknown",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107105",
+      "source": "CISA KEV",
+      "published": "2026-12-30T00:00:00Z",
+      "actors": []
+    },
+    {
+      "cve": "CVE-2026-149566",
+      "title": "CVE-2026-149566 - Broadcom VMware vCenter OS Command Injection Vulnerability",
+      "summary": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter.",
+      "vendor": "Broadcom",
+      "product": "VMware vCenter",
+      "date_added": "2026-12-30",
+      "due_date": "2027-01-02",
+      "ransomware": "Unknown",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566",
+      "source": "CISA KEV",
+      "published": "2026-12-30T00:00:00Z",
+      "actors": []
+    },
+    {
+      "cve": "CVE-2026-13403",
+      "title": "CVE-2026-13403 - Trellix HX Console Server-Side Request Forgery Vulnerability",
+      "summary": "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and permits arbitrary command execution. This vulnerability can be chained with…",
+      "vendor": "Trellix",
+      "product": "Trellix HX Console",
+      "date_added": "2026-12-30",
+      "due_date": "2027-01-02",
+      "ransomware": "Unknown",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13403",
+      "source": "CISA KEV",
+      "published": "2026-12-30T00:00:00Z",
+      "actors": []
+    },
+    {
+      "cve": "CVE-2026-107101",
+      "title": "CVE-2026-107101 - Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+      "summary": "Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host header validation. An unauthenticated remote attacker can inject a crafted Host header to bypass authentication and gain access to protected information. This vulnerability can be chained with CVE-2026-107105 and…",
+      "vendor": "Trellix",
+      "product": "Trellix HX Console",
+      "date_added": "2026-12-30",
+      "due_date": "2027-01-02",
+      "ransomware": "Unknown",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107101",
+      "source": "CISA KEV",
+      "published": "2026-12-30T00:00:00Z",
+      "actors": []
+    },
+    {
+      "cve": "CVE-2026-94182",
+      "title": "CVE-2026-94182 - PaperCut NG/MF Weak Authentication Vulnerability",
+      "summary": "PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality that can allow an unauthenticated remote attacker to obtain a valid authentication token and access protected application functionality.",
+      "vendor": "PaperCut",
+      "product": "PaperCut NG/MF",
+      "date_added": "2026-12-30",
+      "due_date": "2027-01-02",
+      "ransomware": "Unknown",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182",
+      "source": "CISA KEV",
+      "published": "2026-12-30T00:00:00Z",
+      "actors": []
+    },
+    {
+      "cve": "CVE-2026-160616",
+      "title": "CVE-2026-160616 - PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+      "summary": "PaperCut NG/MF contains an insufficient granularity of access control vulnerability in an external API that allows an authenticated nonprivileged attacker to modify restricted configuration and security settings.",
+      "vendor": "PaperCut",
+      "product": "PaperCut NG/MF",
+      "date_added": "2026-12-30",
+      "due_date": "2027-01-13",
+      "ransomware": "Unknown",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160616",
+      "source": "CISA KEV",
+      "published": "2026-12-30T00:00:00Z",
+      "actors": []
+    },
+    {
+      "cve": "CVE-2026-160618",
+      "title": "CVE-2026-160618 - PaperCut MF External Control of File Name or Path Vulnerability",
+      "summary": "PaperCut MF contains an external control of file name or path vulnerability that can allow a privileged attacker to write attacker-controlled content to locations writable by the Application Server account.",
+      "vendor": "PaperCut",
+      "product": "NG/MF",
+      "date_added": "2026-12-30",
+      "due_date": "2027-01-13",
+      "ransomware": "Unknown",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160618",
+      "source": "CISA KEV",
+      "published": "2026-12-30T00:00:00Z",
+      "actors": []
+    },
+    {
+      "cve": "CVE-2026-160619",
+      "title": "CVE-2026-160619 - PaperCut MF Deserialization of Untrusted Data Vulnerability",
+      "summary": "PaperCut MF contains a deserialization of untrusted data vulnerability that can allow an attacker able to place a crafted file in a sensitive location to execute arbitrary code with Application Server privileges.",
+      "vendor": "PaperCut",
+      "product": "MF",
+      "date_added": "2026-12-30",
+      "due_date": "2027-01-02",
+      "ransomware": "Unknown",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160619",
+      "source": "CISA KEV",
+      "published": "2026-12-30T00:00:00Z",
+      "actors": []
+    },
     {
       "cve": "CVE-2026-161211",
       "title": "CVE-2026-161211 - Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
@@ -1239,118 +1351,6 @@
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858",
       "source": "CISA KEV",
       "published": "2026-12-10T00:00:00Z",
-      "actors": []
-    },
-    {
-      "cve": "CVE-2026-147577",
-      "title": "CVE-2026-147577 - Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
-      "summary": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
-      "vendor": "Fortinet",
-      "product": "FortiAnalyzer and FortiManager",
-      "date_added": "2026-12-10",
-      "due_date": "2026-12-13",
-      "ransomware": "Unknown",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
-      "source": "CISA KEV",
-      "published": "2026-12-10T00:00:00Z",
-      "actors": []
-    },
-    {
-      "cve": "CVE-2026-0342",
-      "title": "CVE-2026-0342 - Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
-      "summary": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.",
-      "vendor": "Palo Alto Networks",
-      "product": "PAN-OS",
-      "date_added": "2026-12-10",
-      "due_date": "2026-12-24",
-      "ransomware": "Unknown",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
-      "source": "CISA KEV",
-      "published": "2026-12-10T00:00:00Z",
-      "actors": []
-    },
-    {
-      "cve": "CVE-2026-105519",
-      "title": "CVE-2026-105519 - Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
-      "summary": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access…",
-      "vendor": "Microsoft",
-      "product": "Windows",
-      "date_added": "2026-12-10",
-      "due_date": "2026-12-13",
-      "ransomware": "Unknown",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
-      "source": "CISA KEV",
-      "published": "2026-12-10T00:00:00Z",
-      "actors": []
-    },
-    {
-      "cve": "CVE-2026-23871",
-      "title": "CVE-2026-23871 - Meta Platforms WhatsApp Improper Input Validation Vulnerability",
-      "summary": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread.",
-      "vendor": "Meta Platforms",
-      "product": "WhatsApp",
-      "date_added": "2026-12-09",
-      "due_date": "2026-12-23",
-      "ransomware": "Unknown",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871",
-      "source": "CISA KEV",
-      "published": "2026-12-09T00:00:00Z",
-      "actors": []
-    },
-    {
-      "cve": "CVE-2026-52910",
-      "title": "CVE-2026-52910 - Linux Kernel BPF Reuseport Race Condition Vulnerability",
-      "summary": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the vulnerability to escalate…",
-      "vendor": "Linux",
-      "product": "Kernel",
-      "date_added": "2026-12-09",
-      "due_date": "2026-12-12",
-      "ransomware": "Unknown",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910",
-      "source": "CISA KEV",
-      "published": "2026-12-09T00:00:00Z",
-      "actors": []
-    },
-    {
-      "cve": "CVE-2026-142748",
-      "title": "CVE-2026-142748 - Microsoft .NET Framework Code Injection Vulnerability",
-      "summary": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
-      "vendor": "Microsoft",
-      "product": ".NET Framework",
-      "date_added": "2026-12-09",
-      "due_date": "2026-12-12",
-      "ransomware": "Known",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
-      "source": "CISA KEV",
-      "published": "2026-12-09T00:00:00Z",
-      "actors": []
-    },
-    {
-      "cve": "CVE-2026-145717",
-      "title": "CVE-2026-145717 - F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
-      "summary": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management…",
-      "vendor": "F5",
-      "product": "BIG-IP APM",
-      "date_added": "2026-12-09",
-      "due_date": "2026-12-12",
-      "ransomware": "Unknown",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
-      "source": "CISA KEV",
-      "published": "2026-12-09T00:00:00Z",
-      "actors": []
-    },
-    {
-      "cve": "CVE-2026-144435",
-      "title": "CVE-2026-144435 - F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
-      "summary": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the…",
-      "vendor": "F5",
-      "product": "AI Guardrails and Red Team",
-      "date_added": "2026-12-09",
-      "due_date": "2026-12-23",
-      "ransomware": "Unknown",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
-      "source": "CISA KEV",
-      "published": "2026-12-09T00:00:00Z",
       "actors": []
     }
   ]
