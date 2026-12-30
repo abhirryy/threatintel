@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T01:33:21Z",
+  "generated_at": "2026-12-30T08:35:10Z",
   "next_update_hint": "every 3 hours",
   "counts": {
     "osint_news": 150,
@@ -13,6 +13,46 @@
       "url": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
       "source": "Dark Reading",
       "published": "2027-02-09T16:00:00Z",
+      "actors": []
+    },
+    {
+      "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+      "summary": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external access. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+      "source": "BleepingComputer",
+      "published": "2026-12-30T08:14:11Z",
+      "actors": []
+    },
+    {
+      "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+      "summary": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026. The stealer, dubbed P7, is equipped to steal passwords,…",
+      "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+      "source": "The Hacker News",
+      "published": "2026-12-30T07:57:59Z",
+      "actors": []
+    },
+    {
+      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. Details of the flaws are below -…",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+      "source": "The Hacker News",
+      "published": "2026-12-30T05:18:45Z",
+      "actors": []
+    },
+    {
+      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+      "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, the foundation's own identity management software, and the intrusion was…",
+      "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+      "source": "The Hacker News",
+      "published": "2026-12-30T02:38:42Z",
+      "actors": []
+    },
+    {
+      "title": "Why One-Size-Fits-All AI Governance Fails in APAC",
+      "summary": "Global AI strategies often fall short in the Asia-Pacific region. In this video Q&A, IQSIGHT's Sudhir Tiku explains why localized governance, edge AI, and data sovereignty matter, and how to find a better approach.",
+      "url": "https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac",
+      "source": "Dark Reading",
+      "published": "2026-12-30T02:00:00Z",
       "actors": []
     },
     {
@@ -376,14 +416,6 @@
       "actors": []
     },
     {
-      "title": "Microsoft to disable Exchange Online basic auth by default in January",
-      "summary": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
-      "source": "BleepingComputer",
-      "published": "2026-12-28T14:39:18Z",
-      "actors": []
-    },
-    {
       "title": "A Tour of Hacktivism in the United States",
       "summary": "Dark Reading Confidential Episode 24: Threat landscape experts offer an overview of hacktivism in the US, including what is and isn't hacktivism, and who needs to care about it.",
       "url": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states",
@@ -453,38 +485,6 @@
       "url": "https://isc.sans.edu/diary/rss/33656",
       "source": "SANS Internet Storm Center",
       "published": "2026-12-27T09:37:43Z",
-      "actors": []
-    },
-    {
-      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-      "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction…",
-      "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-      "source": "The Hacker News",
-      "published": "2026-12-26T08:47:44Z",
-      "actors": []
-    },
-    {
-      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
-      "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December 24,…",
-      "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
-      "source": "The Hacker News",
-      "published": "2026-12-26T06:46:11Z",
-      "actors": []
-    },
-    {
-      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
-      "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 and targeted various…",
-      "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
-      "source": "The Hacker News",
-      "published": "2026-12-25T22:10:54Z",
-      "actors": []
-    },
-    {
-      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-      "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are…",
-      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-      "source": "The Hacker News",
-      "published": "2026-12-25T18:28:52Z",
       "actors": []
     }
   ],
