@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T20:32:50Z",
+  "generated_at": "2026-12-30T01:33:21Z",
   "next_update_hint": "every 3 hours",
   "counts": {
     "osint_news": 150,
@@ -13,6 +13,30 @@
       "url": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
       "source": "Dark Reading",
       "published": "2027-02-09T16:00:00Z",
+      "actors": []
+    },
+    {
+      "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+      "summary": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far fewer stories than ever before, somehow this blog attracted a record number of eyeballs in 2026. So…",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "source": "Krebs on Security",
+      "published": "2026-12-29T23:17:21Z",
+      "actors": []
+    },
+    {
+      "title": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
+      "summary": "The director of Wyoming's Department of Enterprise Technology Service said the state had “experienced a series of separate, similarly styled cyberattacks targeting state websites and infrastructure.”",
+      "url": "https://therecord.media/wyoming-state-government-cyberattacks",
+      "source": "The Record",
+      "published": "2026-12-29T21:19:00Z",
+      "actors": []
+    },
+    {
+      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+      "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+      "source": "BleepingComputer",
+      "published": "2026-12-29T20:36:45Z",
       "actors": []
     },
     {
@@ -125,14 +149,6 @@
       "url": "https://therecord.media/citrix-cyberattack-breach-cloud",
       "source": "The Record",
       "published": "2026-12-29T13:30:00Z",
-      "actors": []
-    },
-    {
-      "title": "Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach",
-      "summary": "The attorneys general of New York, Connecticut and Massachusetts alleged that a hacker gained access to the academic health system — and data for about 5.83 million patients — after a firewall engineer temporarily turned off multifactor identification protocols that protected its virtual private network in October…",
-      "url": "https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach",
-      "source": "The Record",
-      "published": "2026-12-29T13:27:00Z",
       "actors": []
     },
     {
@@ -384,14 +400,6 @@
       "actors": []
     },
     {
-      "title": "Microsoft Teams now lets admins block custom file extensions",
-      "summary": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
-      "source": "BleepingComputer",
-      "published": "2026-12-28T13:28:56Z",
-      "actors": []
-    },
-    {
       "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
       "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability CVE-2026-152654 SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel…",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
@@ -477,14 +485,6 @@
       "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
       "source": "The Hacker News",
       "published": "2026-12-25T18:28:52Z",
-      "actors": []
-    },
-    {
-      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-      "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds were not affected.…",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-      "source": "The Hacker News",
-      "published": "2026-12-25T17:19:21Z",
       "actors": []
     }
   ],
