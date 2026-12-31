@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T10:14:42Z",
+  "generated_at": "2026-12-31T17:57:42Z",
   "next_update_hint": "every 3 hours",
   "counts": {
     "osint_news": 150,
@@ -13,6 +13,102 @@
       "url": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
       "source": "Dark Reading",
       "published": "2027-02-09T16:00:00Z",
+      "actors": []
+    },
+    {
+      "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+      "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+      "source": "BleepingComputer",
+      "published": "2026-12-31T16:14:11Z",
+      "actors": []
+    },
+    {
+      "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+      "summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+      "source": "BleepingComputer",
+      "published": "2026-12-31T15:49:47Z",
+      "actors": []
+    },
+    {
+      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+      "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted its internal network,…",
+      "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+      "source": "The Hacker News",
+      "published": "2026-12-31T15:17:26Z",
+      "actors": []
+    },
+    {
+      "title": "Zoho confirms data breach after hackers compromise employee accounts",
+      "summary": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+      "source": "BleepingComputer",
+      "published": "2026-12-31T14:45:30Z",
+      "actors": []
+    },
+    {
+      "title": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
+      "summary": "The company said it received the demand on December 30 and was investigating whether the attack was linked to a breach disclosed earlier this month, when a ransomware group claimed to have stolen data from four major Italian luxury brands.",
+      "url": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
+      "source": "The Record",
+      "published": "2026-12-31T14:37:00Z",
+      "actors": []
+    },
+    {
+      "title": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
+      "summary": "",
+      "url": "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security",
+      "source": "Dark Reading",
+      "published": "2026-12-31T14:30:54Z",
+      "actors": []
+    },
+    {
+      "title": "France pulls the plug on state websites amid ‘unprecedented’ hacks",
+      "summary": "The French government took its tax website offline and suspended driver’s license applications following a cyber intrusion, with Prime Minister Sébastien Lecornu warning that an unprecedented wave of cyberattacks is disrupting public services.",
+      "url": "https://therecord.media/france-cyberattacks-website-offline",
+      "source": "The Record",
+      "published": "2026-12-31T14:15:00Z",
+      "actors": []
+    },
+    {
+      "title": "The Good News: Cybersecurity's Bright Spots in 2026",
+      "summary": "Industry leaders highlight AI-driven patching gains, communitywide collaboration, and a heightened public security conversation as silver linings in a rocky year.",
+      "url": "https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026",
+      "source": "Dark Reading",
+      "published": "2026-12-31T14:00:00Z",
+      "actors": []
+    },
+    {
+      "title": "Spanish soccer federation hit by cyberattack ahead of winter transfer window",
+      "summary": "Spain’s national soccer federation disclosed a cyberattack that affected the digital platform used to register players and issue licenses.",
+      "url": "https://therecord.media/spain-football-rfef-cyberattack",
+      "source": "The Record",
+      "published": "2026-12-31T13:15:00Z",
+      "actors": []
+    },
+    {
+      "title": "SANS Wouldn't Fire Me, So I Fired Myself, (Thu, Dec 31st)",
+      "summary": "As I announced a few weeks ago on the podcast, my tenure as Director of the Internet Storm Center and Dean of Research for the SANS.edu college will end at the end of the year. I would like to take a moment to explain why and how the Internet Storm Center will move forward.",
+      "url": "https://isc.sans.edu/diary/rss/33664",
+      "source": "SANS Internet Storm Center",
+      "published": "2026-12-31T12:39:55Z",
+      "actors": []
+    },
+    {
+      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+      "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security issue that could allow a threat actor to compromise certain Actions workflows,\" Vladimir…",
+      "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+      "source": "The Hacker News",
+      "published": "2026-12-31T11:54:01Z",
+      "actors": []
+    },
+    {
+      "title": "European banks shut off online services as cyberattacks surge",
+      "summary": "At least 18 banks in six European countries have restricted their online services over the past two weeks — some after security breaches, others as a precaution — amid growing concerns that AI-enabled cyberattacks could cause widespread disruption to the financial sector.",
+      "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+      "source": "The Record",
+      "published": "2026-12-31T11:00:00Z",
       "actors": []
     },
     {
@@ -40,7 +136,7 @@
       "actors": []
     },
     {
-      "title": "Vim flaw lets a crafted text file run commands when opened",
+      "title": "New Vim flaw allows Linux, macOS command execution when opening files",
       "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
       "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
       "source": "BleepingComputer",
@@ -85,30 +181,6 @@
       "url": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
       "source": "The Record",
       "published": "2026-12-30T22:00:00Z",
-      "actors": []
-    },
-    {
-      "title": "Snap to pay $350 million and make sweeping changes in deal over child safety harms",
-      "summary": "A proposed settlement with dozens of state attorneys general includes significant changes to how Snapchat will treat minors.",
-      "url": "https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement",
-      "source": "The Record",
-      "published": "2026-12-30T20:52:00Z",
-      "actors": []
-    },
-    {
-      "title": "Rhode Island cancels New Year court dates after cyberattack",
-      "summary": "The Rhode Island Judiciary said the incident began on Sunday, December 27 and forced the court’s Chief Justice to issue an executive order suspending court dates until January 6.",
-      "url": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
-      "source": "The Record",
-      "published": "2026-12-30T19:55:00Z",
-      "actors": []
-    },
-    {
-      "title": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand",
-      "summary": "A Singapore nonprofit providing HIV prevention and treatment said it received a ransom demand from a hacker claiming to have breached its testing registration system, the latest in a string of cyber incidents affecting the country.",
-      "url": "https://therecord.media/singapore-cyberattacks-hiv-ai",
-      "source": "The Record",
-      "published": "2026-12-30T18:30:00Z",
       "actors": []
     },
     {
@@ -165,14 +237,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
       "source": "BleepingComputer",
       "published": "2026-12-30T13:58:29Z",
-      "actors": []
-    },
-    {
-      "title": "Slovakia confirms cyberattack on government systems",
-      "summary": "Slovakia’s Government Office — a body supporting the prime minister and cabinet — has taken some services offline as a precaution following a cyberattack.",
-      "url": "https://therecord.media/slovakia-cyberattack-government-office",
-      "source": "The Record",
-      "published": "2026-12-30T13:15:00Z",
       "actors": []
     },
     {
@@ -320,22 +384,6 @@
       "actors": []
     },
     {
-      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
-      "summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
-      "source": "BleepingComputer",
-      "published": "2026-12-29T15:00:16Z",
-      "actors": []
-    },
-    {
-      "title": "Hidden Claude Code data collector used on less than 10% of users",
-      "summary": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
-      "source": "BleepingComputer",
-      "published": "2026-12-29T14:43:10Z",
-      "actors": []
-    },
-    {
       "title": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
       "summary": "Rapid deployment of AI has expanded enterprise attack surfaces with insecure MCP servers, over-privileged agents, and other issues that threat actors are all too eager to weaponize.",
       "url": "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now",
@@ -365,14 +413,6 @@
       "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
       "source": "The Hacker News",
       "published": "2026-12-29T12:31:15Z",
-      "actors": []
-    },
-    {
-      "title": "Red Hat takes Ansible Galaxy offline following security breach",
-      "summary": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
-      "source": "BleepingComputer",
-      "published": "2026-12-29T12:28:42Z",
       "actors": []
     },
     {
@@ -446,46 +486,6 @@
       "source": "The Hacker News",
       "published": "2026-12-29T03:36:54Z",
       "actors": []
-    },
-    {
-      "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
-      "summary": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the attacking side has touched a keyboard. Defenders have AI too, mostly as agents that…",
-      "url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
-      "source": "The Hacker News",
-      "published": "2026-12-29T03:18:00Z",
-      "actors": []
-    },
-    {
-      "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
-      "summary": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday. The last of the uploads queries Galaxy's database for users' GitHub OAuth tokens, the…",
-      "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
-      "source": "The Hacker News",
-      "published": "2026-12-29T03:17:05Z",
-      "actors": []
-    },
-    {
-      "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
-      "summary": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks. The bug lets anyone read files inside the SOGo container without signing in, and it says the information in…",
-      "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
-      "source": "The Hacker News",
-      "published": "2026-12-29T03:01:25Z",
-      "actors": []
-    },
-    {
-      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
-      "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool…",
-      "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
-      "source": "The Hacker News",
-      "published": "2026-12-28T17:00:39Z",
-      "actors": []
-    },
-    {
-      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-      "summary": "Cybersecurity researchers have disclosed details of two campaigns that compromise LiteLLM deployments via different routes to target artificial intelligence (AI) provider credentials stored in the gateways. The activity, according to Lupovis, involved two different operators and two different entry points, but…",
-      "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
-      "source": "The Hacker News",
-      "published": "2026-12-28T16:27:40Z",
-      "actors": []
     }
   ],
   "threat_actors": [
@@ -502,6 +502,20 @@
     }
   ],
   "attack_surface": [
+    {
+      "cve": "CVE-2026-160777",
+      "title": "CVE-2026-160777 - Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "summary": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database login. This can be…",
+      "vendor": "Halo Service Solutions",
+      "product": "HaloPSA",
+      "date_added": "2026-12-31",
+      "due_date": "2027-01-03",
+      "ransomware": "Unknown",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777",
+      "source": "CISA KEV",
+      "published": "2026-12-31T00:00:00Z",
+      "actors": []
+    },
     {
       "cve": "CVE-2026-107105",
       "title": "CVE-2026-107105 - Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
@@ -1326,20 +1340,6 @@
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
       "source": "CISA KEV",
       "published": "2026-12-11T00:00:00Z",
-      "actors": []
-    },
-    {
-      "cve": "CVE-2026-136858",
-      "title": "CVE-2026-136858 - JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
-      "summary": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept builds, access build…",
-      "vendor": "JetBrains",
-      "product": "TeamCity",
-      "date_added": "2026-12-10",
-      "due_date": "2026-12-13",
-      "ransomware": "Unknown",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858",
-      "source": "CISA KEV",
-      "published": "2026-12-10T00:00:00Z",
       "actors": []
     }
   ]
